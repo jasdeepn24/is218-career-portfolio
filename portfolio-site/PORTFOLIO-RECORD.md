@@ -38,3 +38,17 @@ Owner feedback incorporated: preserve the design, prioritize Review 2 requiremen
 ## Verification and remaining work
 
 See `TESTING.md` for actual checks and limits. The draft has both presentation options, current project summaries/case studies, résumé, profiles/repositories, honest status labels, and this record. Owner review remains necessary for contribution wording, personal lessons, Campus Help evidence, and résumé publication. The portfolio owner manually tested the local website in Chrome at 200% zoom on November 25, 2026, and reported no visible layout issues. This check is also documented in TESTING.md. LinkedIn availability and independent peer feedback remain unverified. No research documentation or other repository was changed.
+
+## Integrated Build
+
+**IS218 Review 3 · December 2, 2026**
+
+- [Professional portfolio](https://jasdeepn24.github.io/is218-career-portfolio-research/portfolio/) — the Review 3 version will appear there after the Pages deployment.
+- [Portfolio repository](https://github.com/jasdeepn24/is218-career-portfolio-research) · [Review 3 verification](./TESTING.md#review-3-verification)
+- [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio-research/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. New portfolio peer feedback is pending.
+
+I chose Evidence-First because an internship recruiter can see my focus, open my résumé, and reach a project in the first few links. The featured project pairs an actual screenshot with short descriptions of what I did and how it was checked. The Notebook uses the same content in one column for a longer read and remains available in the footer.
+
+Highway Game is the featured individual project. I set its scope, playtested the driving, and kept the original keyboard controls after both approaches passed the same checks. I used Codex to help build and test the project. The [Highway Game build record](https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html#verification) documents 26 passing frontend tests and 58 passing backend tests from that project. Campus Help is an IT310 group project. My contribution covered homepage branding and navigation, including the Browse Services link to Wix Bookings. RPS remains smaller coursework with source and test links. IS218 Group Customer Studio is **Not started**.
+
+For Review 4, add my approved headshot, collect portfolio-specific feedback, and update Group Customer Studio when work begins. Check the published portfolio after deployment. My full career reflection stays in Canvas.

@@ -54,3 +54,20 @@ Start the server using `README.md`. In Chrome, begin at the top, use Tab to reve
 Still unverified: confirmed 200% browser zoom, screen-reader behavior, physical phone, full standards validator, and peer feedback. The updated page was checked in Chrome; Safari results above apply to the earlier slice only. Notebook is a presentation mockup: section-anchor navigation restores Option A. No production deployment/path check, and no game test suites executed in this task.
 
 - November 25, 2026: Owner manually checked the local portfolio in Chrome at 200% zoom. No visible layout issues were reported.
+
+## Review 3 verification
+
+December 2, 2026 (Eastern time).
+
+| Check | Observed result |
+| --- | --- |
+| VitePress production build | `npm run docs:build` passed. Reproduced the GitHub Pages copy step in the built output. |
+| Deployment paths, links, and assets | Verified the built research homepage links to the portfolio under the repository prefix. Resolved the portfolio's return link, internal fragments, stylesheet, images, and résumé against the built files. IDs were unique. |
+| Contrast | Calculated the text-to-background ratios for the new color palette. The lowest checked text contrast was 6.03:1. |
+| Screenshots and alternative text | Captured the local Highway Game during a demo session and the published Campus Help catalog. Cropped to the game car and a service listing. The WebP files are about 58 KB combined and both images have descriptive alt text and explicit dimensions. |
+| Résumé file | The packaged file matches the Review 2 SHA-256. The one-page PDF contains a structure tree, and PDFKit extracted 2,848 characters including its Education heading. These checks do not establish correct tag order or screen-reader behavior. |
+| External project destinations | Opened the published Highway Game Integrated Build and the Campus Help site and catalog in Chrome during inspection. Reviewed the Highway setup and pinned RPS evidence on GitHub. LinkedIn remains pending manual confirmation. |
+
+The local preview server returned `EPERM` when opening its port. The artifact checks above cover the built files. A live browser pass on the revised portfolio remains pending for desktop and 375 px layout, 200% zoom, Tab, Shift+Tab and Enter, visible focus, Notebook switching, and résumé viewing/download. The earlier Review 2 browser checks are retained above and apply to that revision.
+
+The Highway Game notes report 26 passing frontend tests and 58 passing backend tests. Those are prior project results. The game and RPS test suites were not rerun for this portfolio.
