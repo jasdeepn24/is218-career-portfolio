@@ -10,7 +10,7 @@ A small research notebook connecting employer expectations to Business & Informa
 
 ## Explore the lab
 
-<a :href="withBase('/portfolio/')">View Jasdeep’s professional portfolio</a> for current project work, experience, and résumé.
+<a :href="withBase('/portfolio/')" target="_self">View Jasdeep’s professional portfolio</a> for current project work, experience, and résumé.
 
 - [Job Research](./job-research.md): four official employer postings, qualifications, locations, and availability caveats.
 - [Career Comparison](./career-comparison.md): two possible directions, realistic entry routes, and learning gaps.
