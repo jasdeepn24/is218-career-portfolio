@@ -16,7 +16,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 1rem/1.6 system-ui, sans-serif;
+  font: 1.0625rem/1.65 system-ui, sans-serif;
 }
 a { color: var(--accent); text-underline-offset: .22em; }
 a:hover { color: var(--accent-dark); text-decoration-thickness: .13em; }
@@ -35,7 +35,7 @@ h1 { font-size: clamp(3rem, 7.4vw, 6.8rem); }
 h2 { font-size: clamp(2rem, 3.8vw, 3.15rem); }
 h3 { font-size: 1.25rem; }
 img { display: block; width: 100%; height: auto; }
-.wrap { width: min(72rem, calc(100% - 4rem)); margin-inline: auto; }
+.wrap { width: min(78rem, calc(100% - 4rem)); margin-inline: auto; }
 .skip-link {
   position: absolute;
   top: .5rem;
@@ -63,7 +63,7 @@ nav, .actions, .profile-links {
   gap: .55rem 1.2rem;
 }
 nav a, .profile-links a { display: inline-block; padding-block: .4rem; }
-nav a { color: var(--ink); font-size: .9rem; }
+nav a { color: var(--ink); font-size: .98rem; }
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
@@ -79,7 +79,7 @@ nav a { color: var(--ink); font-size: .9rem; }
   letter-spacing: .07em;
   text-transform: uppercase;
 }
-.intro { max-width: 35rem; margin-bottom: 1.6rem; font-size: 1.15rem; }
+.intro { max-width: 39rem; margin-bottom: 1.6rem; font-size: 1.23rem; }
 .profile-links { margin-top: .8rem; }
 .button {
   display: inline-flex;
@@ -96,18 +96,19 @@ nav a { color: var(--ink); font-size: .9rem; }
 .button:hover { background: var(--accent-dark); color: white; }
 .button-secondary { background: transparent; color: var(--accent); }
 .hero-aside {
-  padding: 1.7rem;
+  padding: clamp(1.35rem, 3vw, 2.35rem);
   border-top: 3px solid var(--accent);
   background: var(--tint);
 }
 .aside-title { margin-bottom: .5rem; font-size: clamp(1.5rem, 3vw, 2.5rem); line-height: 1.13; }
 .aside-note { margin: 0; color: var(--muted); }
-.section { border-top: 1px solid var(--line); padding-block: clamp(2rem, 4vw, 3.6rem); }
+.aside-detail { margin-top: .9rem; }
+.section { border-top: 1px solid var(--line); padding-block: clamp(2.5rem, 5vw, 4.8rem); }
 .section > h2 { margin-bottom: 1.4rem; }
 .feature {
   display: grid;
   grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
-  align-items: start;
+  align-items: center;
   gap: clamp(1rem, 3vw, 2.5rem);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -116,9 +117,14 @@ nav a { color: var(--ink); font-size: .9rem; }
 }
 .feature-image { border-radius: .5rem; }
 .feature h3 { font: 400 clamp(2rem, 4.3vw, 3.5rem)/1.06 Georgia, serif; letter-spacing: -.05em; }
+.feature-secondary {
+  margin-top: 1.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.feature-secondary h3 { font-size: clamp(1.85rem, 3.25vw, 2.65rem); }
 .project-intro { font-size: 1.13rem; }
 .evidence-links { margin-top: 1.25rem; }
-.experience, .coursework-grid {
+.experience {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1rem, 4vw, 3rem);
@@ -129,13 +135,15 @@ nav a { color: var(--ink); font-size: .9rem; }
 .skill-list { padding: 0; margin: 0; list-style: none; }
 .skill-list li { padding: .65rem 0; border-top: 1px solid var(--line); }
 .skill-list span { display: block; color: var(--muted); }
-.coursework-card {
-  padding: clamp(1rem, 2.5vw, 1.55rem);
-  border: 1px solid var(--line);
+.detail { color: var(--muted); }
+.skills-panel, .about-panel {
+  background: var(--tint);
+  padding: clamp(1.25rem, 3.4vw, 2.4rem);
   border-radius: var(--radius);
-  background: var(--surface);
 }
-.campus-image { max-width: 15rem; margin-bottom: 1rem; border-radius: .4rem; }
+.about-panel { border-inline-start: 3px solid var(--accent); }
+.about-panel p { max-width: 66ch; }
+.about-panel p:last-child { margin-bottom: 0; }
 .studio-status {
   display: flex;
   flex-wrap: wrap;
@@ -149,13 +157,13 @@ nav a { color: var(--ink); font-size: .9rem; }
 #notebook { display: none; }
 #notebook:target { display: inline; }
 body:has(#notebook:target) .wrap { max-width: 47.5rem; }
-body:has(#notebook:target) :is(.hero, .feature, .experience, .coursework-grid) { grid-template-columns: 1fr; }
+body:has(#notebook:target) :is(.hero, .feature, .experience) { grid-template-columns: 1fr; }
 body:has(#notebook:target) .hero-aside { display: none; }
 body:has(#notebook:target) .feature-image { max-width: 31rem; }
 
 @media (max-width: 750px) {
   .wrap { width: calc(100% - 2rem); }
-  .hero, .feature, .experience, .coursework-grid { grid-template-columns: 1fr; }
+  .hero, .feature, .experience { grid-template-columns: 1fr; }
   .hero-aside { max-width: 26rem; }
 }
 @media (max-width: 380px) {
