@@ -30,3 +30,18 @@ Use the presentation links at the top to inspect Option A (selected Evidence-Fir
 The attached résumé is available under `assets/resume/`, with view/download links. About and Skills now include the supplied internship and minor. Professional links include the approved GitHub and LinkedIn profiles and both project repositories.
 
 See `PORTFOLIO-RECORD.md` for the design comparison, evidence, changes, privacy decisions, owner feedback, and pending peer feedback. `TESTING.md` records actual verification. Contribution details, personal lessons, and Campus Help evidence still need owner review. The original résumé is preserved exactly, including its email and academic information. No publication is authorized.
+
+## Review 3 preview
+
+Run these commands from the repository root. They mirror the portfolio copy step in the Pages workflow.
+
+```sh
+npm run docs:build
+mkdir -p docs/.vitepress/dist/portfolio
+cp -R portfolio-site/. docs/.vitepress/dist/portfolio/
+npm run docs:preview -- --port 4178
+```
+
+Open <http://127.0.0.1:4178/is218-career-portfolio-research/portfolio/>. The Career & Portfolio Lab link returns to the research site at the repository root.
+
+Evidence-First is the default. Use **Case-Study Notebook view** in the footer to see the same content in a narrower reading column. **Return to Evidence-First** restores the selected layout. The About me section near the bottom can sit beside a headshot when one is available.

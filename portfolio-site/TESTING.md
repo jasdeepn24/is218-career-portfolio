@@ -54,3 +54,34 @@ Start the server using `README.md`. In Chrome, begin at the top, use Tab to reve
 Still unverified: confirmed 200% browser zoom, screen-reader behavior, physical phone, full standards validator, and peer feedback. The updated page was checked in Chrome; Safari results above apply to the earlier slice only. Notebook is a presentation mockup: section-anchor navigation restores Option A. No production deployment/path check, and no game test suites executed in this task.
 
 - November 25, 2026: Owner manually checked the local portfolio in Chrome at 200% zoom. No visible layout issues were reported.
+
+## Review 3 verification
+
+December 2, 2026 (Eastern time).
+
+| Check | Observed result |
+| --- | --- |
+| VitePress production build | `npm run docs:build` passed. Reproduced the GitHub Pages copy step in the built output. |
+| Deployment paths, links, and assets | Verified the built research homepage links to the portfolio under the repository prefix. Resolved the portfolio's return link, internal fragments, stylesheet, images, and résumé against the built files. IDs were unique. |
+| Contrast | Calculated the text-to-background ratios for the new color palette. The lowest checked text contrast was 6.03:1. |
+| Screenshots and alternative text | Captured the local Highway Game during a demo session and the published Campus Help catalog. Cropped to the game car and a service listing. The WebP files are about 58 KB combined and both images have descriptive alt text and explicit dimensions. |
+| Résumé file | The packaged file matches the Review 2 SHA-256. The one-page PDF contains a structure tree, and PDFKit extracted 2,848 characters including its Education heading. These checks do not establish correct tag order or screen-reader behavior. |
+| External project destinations | Opened the published Highway Game Integrated Build and the Campus Help site and catalog in Chrome during inspection. Reviewed the Highway setup and pinned RPS evidence on GitHub. LinkedIn remains pending manual confirmation. |
+
+The local preview server returned `EPERM` when opening its port. The artifact checks above cover the built files. A live browser pass on the revised portfolio remains pending for desktop and 375 px layout, 200% zoom, Tab, Shift+Tab and Enter, visible focus, Notebook switching, and résumé viewing/download. The earlier Review 2 browser checks are retained above and apply to that revision.
+
+The Highway Game notes report 26 passing frontend tests and 58 passing backend tests. Those are prior project results. The game and RPS test suites were not rerun for this portfolio.
+
+## Review 3 refinement checks
+
+December 2, 2026 (Eastern time). These checks apply to the revised portfolio built in the original local repository.
+
+| Check | Observed result |
+| --- | --- |
+| Build and navigation | `npm run docs:build` passed. Copied the portfolio into the VitePress output and started a fresh production preview. Before the fix, clicking through from the Lab displayed a VitePress 404 even though the same URL opened directly. After the fix, clicking the Lab’s portfolio link opened the portfolio, and clicking Career & Portfolio Lab returned to the Lab. |
+| Layout and Notebook | Chrome desktop showed side-by-side project layouts with no horizontal overflow. At 375 CSS pixels in a browser viewport, the project layout stacked and the document width stayed at 375 pixels. The Notebook link produced the narrower one-column layout and the return link restored Evidence-First. |
+| Keyboard | In Chrome, Tab reached the skip link with a visible outline. Enter focused main. Tab reached View projects, and Shift+Tab returned to the résumé link in the main navigation. Focus outlines remained visible during those checks. |
+| Images and links | The production preview loaded all three screenshots with descriptive alt text. The new WebP captures show a played RPS round and the published Campus Help homepage. The Highway Game image is unchanged. Local files and fragment targets resolved. The seven unique GitHub and project URLs returned HTTP 200. LinkedIn was outside this retest. |
+| Résumé | Chrome opened the existing PDF and downloaded it using the portfolio links. The download SHA-256 matched the existing source PDF. |
+
+The earlier testing history and project evidence remain above. The revised build was checked on the local production preview. GitHub Pages deployment verification is still pending.

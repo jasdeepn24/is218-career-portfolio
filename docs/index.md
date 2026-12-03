@@ -1,3 +1,7 @@
+<script setup>
+import { withBase } from 'vitepress'
+</script>
+
 # Career & Portfolio Lab
 
 NJIT IS218 · Career research and portfolio planning · November 11, 2026
@@ -5,6 +9,8 @@ NJIT IS218 · Career research and portfolio planning · November 11, 2026
 A small research notebook connecting employer expectations to Business & Information Systems coursework and verifiable project evidence.
 
 ## Explore the lab
+
+<a :href="withBase('/portfolio/')" target="_self">View Jasdeep’s professional portfolio</a> for current project work, experience, and résumé.
 
 - [Job Research](./job-research.md): four official employer postings, qualifications, locations, and availability caveats.
 - [Career Comparison](./career-comparison.md): two possible directions, realistic entry routes, and learning gaps.
@@ -16,7 +22,7 @@ Employer facts are paraphrased from linked official sources. Interpretations and
 
 Course status was checked against a student-supplied unofficial transcript. Project details also use the student's own account, the public RPS repository, and the existing local highway research documentation. Coursework does not establish professional mastery.
 
-**Current work:** Fall 2026 courses are in progress. RPS is completed according to the student. Campus Help and the highway game are planning work; the highway project is not a playable game.
+**November 11 planning snapshot:** Fall 2026 courses are in progress. RPS is completed according to the student. Campus Help and the highway game are planning work; the highway project is not a playable game.
 
 ## Privacy and scope
 
