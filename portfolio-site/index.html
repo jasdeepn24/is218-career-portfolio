@@ -13,7 +13,8 @@
     <a class="wordmark" href="#home">Jasdeep Nagra</a>
     <nav aria-label="Main navigation">
       <a href="#projects">Projects</a>
-      <a href="#about">Experience</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
       <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé (PDF)</a>
     </nav>
   </header>
@@ -23,7 +24,7 @@
       <div>
         <p class="eyebrow">NJIT · Business &amp; Information Systems</p>
         <h1 id="intro-title">Jasdeep Nagra</h1>
-        <p class="intro">I’m an NJIT student with a Data Analytics minor. I’m looking for a Summer 2027 internship in business analytics, data analytics, or business-facing technology.</p>
+        <p class="intro">I study Business &amp; Information Systems at NJIT and minor in Data Analytics. I’m looking for a Summer 2027 internship where I can use data or technology to help a team make better decisions.</p>
         <div class="actions">
           <a class="button" href="#projects">View projects</a>
           <a class="button button-secondary" href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">View résumé (PDF)</a>
@@ -37,6 +38,8 @@
         <p class="eyebrow">Current experience</p>
         <p class="aside-title">Data Science &amp;<br> Analytics Intern</p>
         <p class="aside-note">Sports Media Inc. · Since June 2026</p>
+        <p class="aside-detail">I work on Excel reporting and sports sponsorship research.</p>
+        <a href="#experience">More about my internship</a>
       </aside>
     </section>
 
@@ -44,11 +47,11 @@
       <h2 id="projects-title">Selected work</h2>
       <article class="feature" id="highway-case-study" aria-labelledby="highway-title">
         <img class="feature-image" src="assets/highway-gameplay.webp" width="940" height="718" alt="A blue player car centered between the lane markers in Highway Game">
-        <div class="feature-content">
+        <div>
           <p class="eyebrow">IS218 · Individual project · Runs locally</p>
           <h3 id="highway-title">Highway Game</h3>
           <p class="project-intro">A three-lane driving game where players can save a run and come back to their results.</p>
-          <p>I set the scope around a 20-second run and playtested how the car handles moving traffic. I used Codex to help build and test the game and account features. I kept the simpler keyboard controls after both designs passed the same five checks.</p>
+          <p>I wanted to build a game that could fit into a quick break, so I kept each run to 20 seconds. I set the scope, playtested the driving around moving traffic, and used Codex to help implement and test the game and account features. I kept the original keyboard handler after both approaches passed the same five checks.</p>
           <p>Three.js draws the road and traffic. Flask handles sign-in, and SQLite stores saved scores. Players can view a private dashboard and change their display name or password. The project recorded <strong>26 frontend and 58 backend tests passing</strong>.</p>
           <div class="actions evidence-links">
             <a class="button" href="https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html">Read the build notes</a>
@@ -56,49 +59,64 @@
           </div>
         </div>
       </article>
+      <article class="feature feature-secondary" id="rps-case-study" aria-labelledby="rps-title">
+        <div>
+          <p class="eyebrow">IS218 · Course starter</p>
+          <h3 id="rps-title">Rock Paper Scissors</h3>
+          <p>Choose a move, see the computer’s choice, and get the result. Each move starts a fresh round.</p>
+          <p>I worked on the winner rules in the supplied starter and checked them against all nine possible matchups. I also played a round, explained why the test for Rock versus Paper should return a loss, and used Tab and Enter to play again.</p>
+          <div class="actions evidence-links">
+            <a href="https://github.com/jasdeepn24/is218_rps_game">Repository</a>
+            <a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/game.py">Winner rules</a>
+            <a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/SPEC.md#work-record">Test evidence</a>
+          </div>
+        </div>
+        <img class="feature-image" src="assets/rps-gameplay.webp" width="960" height="590" alt="Completed Rock Paper Scissors round showing Scissors beating Paper and the three replay buttons" loading="lazy">
+      </article>
     </section>
 
-    <section class="section wrap experience" id="about" aria-labelledby="about-title">
+    <section class="section wrap experience" id="experience" aria-labelledby="experience-title">
       <div>
-        <h2 id="about-title">Experience &amp; education</h2>
+        <h2 id="experience-title">Experience &amp; education</h2>
         <h3>Sports Media Inc.</h3>
-        <p>As a Data Science and Analytics Intern, I build an Excel dashboard to track ambassador and commission performance and help with sports sponsorship research.</p>
+        <p class="detail">Data Science and Analytics Intern · June 2026–present</p>
+        <p>I build an Excel dashboard for the Drive Fear Free project to track ambassador and commission performance. I also work with the analytics team on sports sponsorship research, organizing information into consistent categories and checking it against the source data.</p>
         <h3>New Jersey Institute of Technology</h3>
-        <p>B.S. in Business &amp; Information Systems, Data Analytics minor. Expected May 2028.</p>
+        <p>B.S. in Business &amp; Information Systems, with a minor in Data Analytics. Expected May 2028.</p>
       </div>
-      <div id="skills">
+      <div class="skills-panel" id="skills">
         <h2>Skills I use</h2>
         <ul class="skill-list">
-          <li><strong>Excel</strong><span>Dashboards, reporting, and KPI tracking</span></li>
-          <li><strong>Research</strong><span>Sponsorship research and checking findings against sources</span></li>
-          <li><strong>Web projects</strong><span>HTML, CSS, Wix navigation, and browser testing</span></li>
+          <li><strong>Excel &amp; reporting</strong><span>Dashboards, reporting, and KPI tracking through my internship.</span></li>
+          <li><strong>Research</strong><span>Sponsorship research, organizing data, and checking findings against sources.</span></li>
+          <li><strong>Web projects &amp; testing</strong><span>HTML and CSS, Wix navigation, and browser and keyboard testing.</span></li>
         </ul>
       </div>
     </section>
 
-    <section class="section wrap" aria-labelledby="coursework-title">
-      <h2 id="coursework-title">More coursework</h2>
-      <div class="coursework-grid">
-        <article class="coursework-card" id="rps-case-study" aria-labelledby="rps-title">
-          <p class="eyebrow">IS218 · Course starter</p>
-          <h3 id="rps-title">Rock Paper Scissors</h3>
-          <p>I checked the winner rules, played a round, and used the keyboard to replay. The tests cover all nine matchups and a browser replay.</p>
-          <div class="actions">
-            <a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/game.py">Game rules</a>
-            <a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/SPEC.md#work-record">Test evidence</a>
-          </div>
-        </article>
-        <article class="coursework-card" id="campus-case-study" aria-labelledby="campus-title">
-          <img class="campus-image" src="assets/campus-help-catalog.webp" width="650" height="860" alt="Excel and SQL Tutoring listing in the public Campus Help catalog" loading="lazy">
+    <section class="section wrap" aria-labelledby="group-title">
+      <h2 id="group-title">Group projects</h2>
+      <article class="feature feature-secondary" id="campus-case-study" aria-labelledby="campus-title">
+        <img class="feature-image" src="assets/campus-help-home.webp" width="1050" height="618" alt="Campus Help homepage with student-to-student marketplace branding, service photos, and an Explore button" loading="lazy">
+        <div>
           <p class="eyebrow">IT310 · Group project</p>
           <h3 id="campus-title">Campus Help</h3>
-          <p>I updated the homepage branding and navigation and connected <strong>Browse Services</strong> to the Wix Bookings catalog. The public site shows the service listings and booking entry points.</p>
+          <p>Our team built a Wix site where NJIT students can browse services such as tutoring, tech support, and photography.</p>
+          <p>I updated the homepage branding and navigation and connected <strong>Browse Services</strong> to the Wix Bookings catalog so visitors could get from the homepage to the listings.</p>
           <a href="https://jsn3537.wixstudio.com/my-site-1">Visit Campus Help</a>
-        </article>
-      </div>
+        </div>
+      </article>
       <div class="studio-status">
         <h3>IS218 Group Customer Studio</h3>
         <p>Not started</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="about" aria-labelledby="about-title">
+      <div class="about-panel">
+        <h2 id="about-title">About me</h2>
+        <p>I’m studying business, information systems, and data analytics at NJIT. I like working on problems where I can take a spreadsheet, a website, or a process and make it easier for someone to use. That’s what draws me to business analytics and business-facing technology.</p>
+        <p>I follow basketball and soccer, and I enjoy looking at the numbers behind what happens in a game. I’m looking to build on that experience in a Summer 2027 internship.</p>
       </div>
     </section>
 

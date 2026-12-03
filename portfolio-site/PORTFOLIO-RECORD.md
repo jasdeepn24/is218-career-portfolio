@@ -52,3 +52,7 @@ I chose Evidence-First because an internship recruiter can see my focus, open my
 Highway Game is the featured individual project. I set its scope, playtested the driving, and kept the original keyboard controls after both approaches passed the same checks. I used Codex to help build and test the project. The [Highway Game build record](https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html#verification) documents 26 passing frontend tests and 58 passing backend tests from that project. Campus Help is an IT310 group project. My contribution covered homepage branding and navigation, including the Browse Services link to Wix Bookings. RPS remains smaller coursework with source and test links. IS218 Group Customer Studio is **Not started**.
 
 For Review 4, add my approved headshot, collect portfolio-specific feedback, and update Group Customer Studio when work begins. Check the published portfolio after deployment. My full career reflection stays in Canvas.
+
+### Visual review refinements
+
+After reviewing the local build, I kept Evidence-First and the existing palette. I widened the reading area and added separate sections for my experience, skills, and personal interests. RPS now has a completed-round capture beside its case study, and Campus Help has a wider screenshot of its published homepage. The research and portfolio links use normal page navigation between the two sites. See the [refinement checks](./TESTING.md#review-3-refinement-checks).
