@@ -11,7 +11,8 @@ export default defineConfig({
       { text: 'Job Research', link: '/job-research' },
       { text: 'Career Comparison', link: '/career-comparison' },
       { text: 'Portfolio Plan', link: '/portfolio-plan' },
-      { text: 'Integrated Build', link: '/planning/integrated-build' }
+      { text: 'Integrated Build', link: '/planning/integrated-build' },
+      { text: 'Review 4', link: '/planning/review-4' }
     ],
     outline: [2, 3],
     footer: { message: 'NJIT IS218 · Research and planning · Checked November 11, 2026' }

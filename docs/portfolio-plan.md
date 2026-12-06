@@ -1,6 +1,29 @@
 # Portfolio Plan
 
-A proposal for a future portfolio. The current four-page site is the research notebook, not the finished portfolio.
+## Review 4 specification
+
+The portfolio is for readers deciding whether to explore my work or contact me. The approved refinement keeps the gameplay-led opening and turns the two overlapping project indexes into one expandable directory. My internship gets its own page. The research Lab holds the earlier Notebook, detailed career research and unfinished coursework.
+
+| ID | User story | Functional requirement and acceptance check |
+| --- | --- | --- |
+| 1 | I want to find a project, person or résumé from any story. | All nine current pages share Home, Projects, Experience, About, Contact and a direct résumé PDF link. Include name, professional descriptor, approved profiles, descriptive title and description, and a cream-on-green JN favicon. Each footer links the main destinations, profiles, résumé and Lab. |
+| 2 | I want a reason to read past the homepage. | Lead with Highway Racing, the existing screenshot and a working article link. Preview the other three projects, the internship, current learning, the person behind the work and a contact route. Use contrasting section layouts. |
+| 3 | I want to scan and then inspect the work. | Projects has exactly four keyboard-operable disclosures. Each exposes its category, scope/status, technology, contribution, decision, image or CLI excerpt, article and evidence. Plus changes to minus when opened. |
+| 4 | I want to follow the evidence and keep reading. | Retain the four article URLs, name each project's scope and evidence limits, and link the previous and next articles. Highway Racing has the most detailed development story. |
+| 5 | I want to understand the internship and career direction. | Experience explains the documented dashboard measures and sponsorship work. About includes degree, minor, interests, skills and learning goals. Contact links approved profiles and the original PDF. |
+| 6 | I want the site to work with touch or a keyboard. | Check nine pages at phone, tablet and desktop widths (375, 768, 1280 px) for horizontal overflow. Check a keyboard path through the mobile menu, skip link and project disclosure, visible focus, and menu/summary targets at least 44 px high. Use no interaction animation. |
+| 7 | I want old links and evidence to remain usable. | Old Work and Case Studies URLs lead to Projects and Background leads to About. Check local links/assets beneath the Pages prefix, unchanged PDF bytes, and the archived Notebook link from the Lab. Keep Studio's status in academic records only. |
+| 8 | I want to tell verified work from plans. | Build the production output, distinguish project tests from portfolio checks, and record actual results and pending checks in the handoff. Keep publication pending owner approval. |
+
+Design references reviewed for their story-led opening, collapsible project summaries and responsive navigation: [professor's site](https://keithwilliams.org/), [repository](https://github.com/kaw393939/kaw393939.github.io) and [responsive CSS](https://github.com/kaw393939/kaw393939.github.io/blob/main/docs/.vitepress/theme/style.css). Use original text, styling and branding with the existing palette.
+
+### Earlier Review 4 draft
+
+The first local draft used Home, Work, Case Studies, Background and Contact. The owner's visual review led to the revised structure above.
+
+## Historical planning record
+
+The following is the original plan leading into Review 2. Review 3 selected Evidence-First and kept the Notebook comparison. Its [Integrated Build record](./planning/integrated-build.md) preserves that decision. The single-page architecture and student-centered opening below describe the earlier direction.
 
 ## Target reader
 

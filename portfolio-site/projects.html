@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects and case studies | Jasdeep Nagra</title>
+  <meta name="description" content="Explore four projects through gameplay, interface captures, a calculator demonstration and the decisions behind each.">
+  <link rel="icon" href="assets/jn.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/editorial.css">
+  <script src="assets/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header wrap">
+    <div class="brand"><a class="wordmark" href="index.html">Jasdeep Nagra</a><small>Business, data &amp; technology</small></div>
+    <div class="social"><a href="https://github.com/jasdeepn24">GitHub</a> <a href="https://www.linkedin.com/in/jasdeepsinghnagra/">LinkedIn</a></div>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+<header class="page-intro"><p class="eyebrow">Selected work</p><h1>Projects</h1><p class="lead">Open a project for my contribution and a look at the result. Each story links to the code, build notes or published site.</p></header>
+    <div class="project-list">
+      <details id="highway" open>
+        <summary><span><small>Individual game · Local build</small><strong>Highway Racing</strong></span><span class="mark" aria-hidden="true"></span></summary>
+        <div class="project-body">
+          <div><img src="assets/highway-gameplay.webp" width="940" height="718" alt="A blue player car centered between the lane markers in Highway Game"></div>
+          <div><p class="eyebrow">Three.js, Flask and SQLite</p><p>I set the scope for the original three-lane drive and playtested the controls around moving traffic. Giving each player a private score history meant the project had to handle what happened after a run, too.</p><p>I kept the simpler keyboard handler after comparing two approaches on the same five checks. The article follows the documented Review 3 build.</p>
+            <div class="actions"><a href="highway.html">Read the Highway Racing story</a> <a href="https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html">Build notes</a></div>
+          </div>
+        </div>
+      </details>
+      <details id="campus-help">
+        <summary><span><small>IT310 team project · Published</small><strong>Campus Help</strong></span><span class="mark" aria-hidden="true"></span></summary>
+        <div class="project-body">
+          <div><img src="assets/campus-help-home.webp" width="1050" height="618" alt="Campus Help homepage with student-to-student marketplace branding, service photos, and an Explore button" loading="lazy"></div>
+          <div><p class="eyebrow">Wix Studio and Wix Bookings</p><p>Our team built a marketplace where students could browse tutoring, tech support and other services. I worked on the homepage branding and the route from that page to the catalog.</p><p>I connected Browse Services directly to the existing Wix Bookings listings. That kept the homepage focused on helping a visitor find a service.</p>
+            <div class="actions"><a href="campus-help.html">Read the Campus Help story</a> <a href="https://jsn3537.wixstudio.com/my-site-1">Published marketplace</a></div>
+          </div>
+        </div>
+      </details>
+      <details id="rps">
+        <summary><span><small>Course starter · Completed round and replay</small><strong>Rock Paper Scissors</strong></span><span class="mark" aria-hidden="true"></span></summary>
+        <div class="project-body">
+          <div><img src="assets/rps-gameplay.webp" width="960" height="590" alt="Completed Rock Paper Scissors round showing Scissors beating Paper and the three replay buttons" loading="lazy"></div>
+          <div><p class="eyebrow">Python and browser tests</p><p>I worked on the winner rules and checked all nine ordered pairs. The finished round shows both moves, so a player can see why they won, tied or lost.</p><p>Keeping each round independent made replay a small interaction I could check with Tab and Enter.</p>
+            <div class="actions"><a href="rps.html">Read the Rock Paper Scissors story</a> <a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/tests/test_game.py">Rule tests</a></div>
+          </div>
+        </div>
+      </details>
+      <details id="calculator">
+        <summary><span><small>Python coursework · Local CLI</small><strong>Python OOP Calculator</strong></span><span class="mark" aria-hidden="true"></span></summary>
+        <div class="project-body">
+          <div><div class="terminal-preview"><code>&gt; history<br>Calculation History<br>1. Add: 2, 3 = 5</code></div></div>
+          <div><p class="eyebrow">Python and pytest</p><p>I built a calculator in stages, starting with addition and ending with a command-line session that can subtract and keep a numbered history.</p><p>The CLI validates the operands and result before storing a calculation. A failed entry leaves history alone and the next command can still succeed.</p>
+            <div class="actions"><a href="calculator.html">Read the Python OOP Calculator story</a> <a href="https://github.com/jasdeepn24/is218_oop_calculator/blob/260cf8057a0ba37668081e38a09a0a38e596cd3e/calculator/cli.py">CLI source</a></div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <span class="wordmark">Jasdeep Nagra</span>
+    <nav aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé</a>
+    </nav>
+    <div class="footer-links"><a href="https://github.com/jasdeepn24">GitHub</a> <a href="https://www.linkedin.com/in/jasdeepsinghnagra/">LinkedIn</a></div>
+    <a href="../">Career &amp; Portfolio Lab</a>
+  </footer>
+</body>
+</html>

@@ -85,3 +85,17 @@ December 2, 2026 (Eastern time). These checks apply to the revised portfolio bui
 | Résumé | Chrome opened the existing PDF and downloaded it using the portfolio links. The download SHA-256 matched the existing source PDF. |
 
 The earlier testing history and project evidence remain above. The revised build was checked on the local production preview. GitHub Pages deployment verification is still pending.
+
+## Review 4 verification
+
+December 4, 2026. Local production preview under `/is218-career-portfolio-research/`. The site has five primary pages, four project articles and the retained Review 3 layout.
+
+| Check | Actual result |
+| --- | --- |
+| Production build | `npm run docs:build` passed. Copied the portfolio into the output using the Pages workflow's copy step. The rendered Review 4 page and its Lab homepage link were present. |
+| Relative paths and assets | Parsed all ten served portfolio HTML files. Each matched its source. All 18 distinct local URL targets returned HTTP 200, all linked fragments resolved, and each image element had descriptive alt text. The served PDF matched the tracked Review 3 résumé byte for byte. Restarted the local preview after rebuilding to avoid testing stale output. |
+| Responsive navigation | Clicked each of the five primary navigation links in the in-app browser at 375 px and 1280 px. Each opened its own page with the expected heading. Document width equaled viewport width on all ten visits. Home, Work and Background switched between one and two columns. |
+| Keyboard and focus | On Home at 375 px, Tab focused the skip link. Enter moved to main, Tab reached the featured story link, and Enter opened the Highway Racing article. Both focused links had a computed 3 px solid outline. |
+| Calculator evidence | Read the README, arithmetic, history, CLI and CLI tests at revision `260cf80`. Ran the arithmetic, history and CLI modules with scripted input. The CLI rejected hello, showed empty history, added 2 and 3, and listed only the result of 5. The article reproduces that output. The calculator test suite was not rerun. |
+
+The browser check used viewport emulation. A physical phone, screen reader, owner visual review, new peer feedback and a post-release check of the public URLs remain outside these results. Earlier project test counts belong to their respective project records.

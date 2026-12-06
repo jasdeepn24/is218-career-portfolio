@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Python OOP Calculator case study | Jasdeep Nagra</title>
+  <meta name="description" content="I built a calculator in stages, starting with addition and ending with a command-line session that can subtract and keep a numbered history.">
+  <link rel="icon" href="assets/jn.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/editorial.css">
+  <script src="assets/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header wrap">
+    <div class="brand"><a class="wordmark" href="index.html">Jasdeep Nagra</a><small>Business, data &amp; technology</small></div>
+    <div class="social"><a href="https://github.com/jasdeepn24">GitHub</a> <a href="https://www.linkedin.com/in/jasdeepsinghnagra/">LinkedIn</a></div>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="location">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+
+    <article>
+    <header class="page-intro">
+      <p class="eyebrow">Python OOP Calculator · IS218 · Python coursework</p>
+      <h1>Keeping a bad entry out of history</h1>
+      <p class="lead">An interactive calculator that remembers the good calculations when an entry goes wrong.</p>
+    </header>
+      
+      <div class="prose">
+        <h2>From an operation to a session</h2>
+        <p>I built this assignment in six stages, starting with an object that adds two numbers. The finished Python CLI supports addition, subtraction, and a numbered history. A user can remove an entry by number. Closing the program ends the session and clears its history.</p>
+        <h2>Save only a finished calculation</h2>
+        <p>Add and Subtract share a way to store two operands, but each calculates its own result. The history can hold either object. The CLI checks the input and result before adding anything, so a typing mistake doesn’t leave a half-finished entry behind.</p>
+        <h2>A run with a typing mistake</h2>
+        <p>This excerpt comes from running the project’s CLI with scripted input. After <code>hello</code>, history is empty. The next addition succeeds in the same session.</p>
+        <pre class="transcript">&gt; add
+First number: hello
+Invalid number or result. Please use finite numbers.
+&gt; history
+No calculations in history.
+&gt; add
+First number: 2
+Second number: 3
+Result: 5
+&gt; history
+Calculation History
+
+1. Add: 2, 3 = 5</pre>
+        <p>The repository’s <code>test_invalid_first_number_recovers</code> checks the error message, empty history, and successful retry.</p>
+        <p><a href="https://github.com/jasdeepn24/is218_oop_calculator/blob/260cf8057a0ba37668081e38a09a0a38e596cd3e/README.md">Setup and commands</a> · <a href="https://github.com/jasdeepn24/is218_oop_calculator/blob/260cf8057a0ba37668081e38a09a0a38e596cd3e/calculator/cli.py">CLI implementation</a> · <a href="https://github.com/jasdeepn24/is218_oop_calculator/blob/260cf8057a0ba37668081e38a09a0a38e596cd3e/tests/test_cli.py">CLI tests</a></p>
+        <h2>What history remembers</h2><p>A successful operation stays in the numbered list even after another command runs. The list lives in memory, so ending the session clears it. That boundary keeps the assignment focused on how the operation, the command prompt and history work together.</p>
+        <p><a href="projects.html">All projects</a></p>
+      </div>
+    </article>
+  <nav class="article-nav" aria-label="Adjacent projects"><a href="rps.html">Previous · Rock Paper Scissors</a><a href="highway.html">Next · Highway Racing</a></nav>
+  </main>
+  <footer class="site-footer wrap">
+    <span class="wordmark">Jasdeep Nagra</span>
+    <nav aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé</a>
+    </nav>
+    <div class="footer-links"><a href="https://github.com/jasdeepn24">GitHub</a> <a href="https://www.linkedin.com/in/jasdeepsinghnagra/">LinkedIn</a></div>
+    <a href="../">Career &amp; Portfolio Lab</a>
+  </footer>
+</body>
+</html>

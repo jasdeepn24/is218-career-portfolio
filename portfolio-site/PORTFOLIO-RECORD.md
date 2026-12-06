@@ -56,3 +56,9 @@ For Review 4, add my approved headshot, collect portfolio-specific feedback, and
 ### Visual review refinements
 
 After reviewing the local build, I kept Evidence-First and the existing palette. I widened the reading area and added separate sections for my experience, skills, and personal interests. RPS now has a completed-round capture beside its case study, and Campus Help has a wider screenshot of its published homepage. The research and portfolio links use normal page navigation between the two sites. See the [refinement checks](./TESTING.md#review-3-refinement-checks).
+
+## Review 4 — Improve and Hand Off
+
+Professor feedback shifted the first screen from an internship introduction to the story of a 20-second drive and its saved result. Work gives a quick visual overview, while Case Studies gives each project room for a decision and evidence. Background and Contact keep the résumé and experience easy to find. The footer retains the earlier Notebook layout for comparison.
+
+The calculator article uses an actual CLI transcript to show recovery from a bad entry. Highway Racing, Campus Help and RPS retain their project captures and documented contributions. See the [Review 4 handoff](../docs/planning/review-4.md) and [local verification](./TESTING.md#review-4-verification). Publication and portfolio peer review are pending.

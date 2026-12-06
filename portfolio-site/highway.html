@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Highway Racing case study | Jasdeep Nagra</title>
+  <meta name="description" content="I set the scope for the original three-lane drive and playtested the controls around moving traffic. Giving each player a private score history meant the project had to handle what happened after a run, too.">
+  <link rel="icon" href="assets/jn.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/editorial.css">
+  <script src="assets/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header wrap">
+    <div class="brand"><a class="wordmark" href="index.html">Jasdeep Nagra</a><small>Business, data &amp; technology</small></div>
+    <div class="social"><a href="https://github.com/jasdeepn24">GitHub</a> <a href="https://www.linkedin.com/in/jasdeepsinghnagra/">LinkedIn</a></div>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="location">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+
+    <article>
+    <header class="page-intro">
+      <p class="eyebrow">Highway Racing · Individual project · Runs locally</p>
+      <h1>After the finish line</h1>
+      <p class="lead">How the original 20-second driving challenge grew into a game with private results.</p>
+    </header>
+      <figure><img class="story-image" src="assets/highway-gameplay.webp" width="940" height="718" alt="A blue player car centered between the lane markers in Highway Game"><figcaption>Local gameplay from the Review 3 build.</figcaption></figure>
+      <div class="prose">
+        <h2>A game for a quick break</h2>
+        <p>For the Review 3 build, I kept the drive short on purpose. The player steers around moving traffic on a three-lane road, then decides whether to save the result. I set the scope, playtested the driving, and used Codex to help implement and test the game and account features.</p>
+        <h2>Choosing the controls</h2>
+        <p>I compared the original keyboard handler with a second version that separated input into strategies. Both passed the same five checks. I kept the original because the extra structure didn’t change what players could do.</p>
+        <h2>What happens to a saved run?</h2>
+        <p>Three.js draws the road and traffic. Once the drive ends, Flask handles the account and SQLite stores the result. A returning player can see their run count, best score, and recent results on a private dashboard. Changing a display name or password keeps the scores tied to the same account.</p>
+        <p>The Review 3 build record reports 26 passing frontend tests and 58 passing backend tests. Its checks cover cases that are easy to miss during a drive, including duplicate saves and one player trying to see another player’s results.</p>
+        <p><a href="https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html">Read the recorded project checks</a> · <a href="https://github.com/jasdeepn24/is218-highway-game-research/tree/main/game-app#install-and-run-on-mac">Source and local setup</a></p>
+        <h2>Giving a returning player something to see</h2>
+        <p>A first-time player has no scores. The dashboard needs to handle that visit as well as it handles someone returning after several drives. Once a result is saved, a best score gives the player a target while recent runs show how individual attempts went.</p>
+        <p>Saving also raises a question the driving controls never have to answer: who owns this result? The project checks for a second user viewing someone else’s history and for the same run being submitted twice. Either mistake could make a perfectly good drive appear under the wrong name or count it twice.</p>
+        <h2>Running this version</h2><p>The gameplay capture and counts refer to the Review 3 build. The public build notes explain what was checked. To drive the game, follow the local setup in the source repository.</p>
+        <p><a href="projects.html">All projects</a></p>
+      </div>
+    </article>
+  <nav class="article-nav" aria-label="Adjacent projects"><a href="calculator.html">Previous · Python OOP Calculator</a><a href="campus-help.html">Next · Campus Help</a></nav>
+  </main>
+  <footer class="site-footer wrap">
+    <span class="wordmark">Jasdeep Nagra</span>
+    <nav aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé</a>
+    </nav>
+    <div class="footer-links"><a href="https://github.com/jasdeepn24">GitHub</a> <a href="https://www.linkedin.com/in/jasdeepsinghnagra/">LinkedIn</a></div>
+    <a href="../">Career &amp; Portfolio Lab</a>
+  </footer>
+</body>
+</html>
