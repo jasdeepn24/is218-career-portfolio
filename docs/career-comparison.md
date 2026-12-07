@@ -54,7 +54,7 @@ ACCT 117 is also in progress, but is not a primary technical match here. Spring 
 
 **RPS:** [GitHub repository](https://github.com/jasdeepn24/is218_rps_game), checked November 11, 2026. The public listing includes Python files, tests, and a workflow directory. The student reports a completed project demonstrating Python, testing, and GitHub workflows. This review did not execute its tests or independently certify completion. Use it as bounded evidence of programming and verification, not an AI deployment accomplishment.
 
-**Highway game research:** The [public highway research site](https://jasdeepn24.github.io/is218-highway-game-research/) documents technology comparisons, scope, decisions, and experiments. The local README and planning files were read on November 11, 2026. Three.js is selected; Flask/SQLite is planned; physics and controller work remain research. This supports a discussion of trade-offs and planning. It does not prove a built game, backend, controller integration, performance results, or AI/ML expertise.
+**Highway game research:** The [public highway research site](https://jasdeepn24.github.io/is218-highway-game/) documents technology comparisons, scope, decisions, and experiments. The local README and planning files were read on November 11, 2026. Three.js is selected; Flask/SQLite is planned; physics and controller work remain research. This supports a discussion of trade-offs and planning. It does not prove a built game, backend, controller integration, performance results, or AI/ML expertise.
 
 ## Skills to learn and evidence to create
 

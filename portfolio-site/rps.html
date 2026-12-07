@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rock Paper Scissors case study | Jasdeep Nagra</title>
+  <meta name="description" content="I worked on the winner rules and checked all nine ordered pairs. The finished round shows both moves, so a player can see why they won, tied or lost.">
+  <link rel="icon" href="assets/jn.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/editorial.css">
+  <script src="assets/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header wrap">
+    <div class="brand"><a class="wordmark" href="index.html">Jasdeep Nagra</a><small>Business, data &amp; technology</small></div>
+    <div class="social"><a href="https://github.com/jasdeepn24">GitHub</a> <a href="https://www.linkedin.com/in/jasdeepsinghnagra/">LinkedIn</a></div>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="location">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+
+    <article>
+    <header class="page-intro">
+      <p class="eyebrow">Rock Paper Scissors · IS218 · Course starter</p>
+      <h1>Calling the round from the player’s side</h1>
+      <p class="lead">Three moves produce nine matchups. The question was whether the game called each one correctly.</p>
+    </header>
+      <figure><img class="story-image" src="assets/rps-gameplay.webp" width="960" height="590" alt="Completed Rock Paper Scissors round showing Scissors beating Paper and the three replay buttons" loading="lazy"><figcaption>A completed round with the replay choices still available.</figcaption></figure>
+      <div class="prose">
+        <h2>One round at a time</h2>
+        <p>I worked on the winner rules in the supplied course starter. The player chooses a move, sees the computer’s move, and gets a result. The next choice starts a fresh round without an account or saved score.</p>
+        <h2>Checking both sides of a matchup</h2>
+        <p>Rock against Paper should show a loss because the result is written from the player’s side. Reversing those moves must produce a win. I checked the rules against all nine ordered pairs and played a round using Tab and Enter to play again.</p>
+        <p>The project also includes a browser test for the round and replay flow. The linked run is the recorded coursework result.</p>
+        <p><a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/game.py">Winner rules</a> · <a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/tests/test_game.py">Rule tests</a> · <a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/SPEC.md#work-record">My work record</a> · <a href="https://github.com/jasdeepn24/is218_rps_game/actions/runs/41541972475">CI run</a></p>
+        <h2>Two different checks</h2><p>A rule test can compare Rock and Paper without opening the page. It can’t tell me whether a player can reach the replay choice with a keyboard. Playing a round and choosing again checked that second part of the interaction.</p>
+        <p><a href="projects.html">All projects</a></p>
+      </div>
+    </article>
+  <nav class="article-nav" aria-label="Adjacent projects"><a href="campus-help.html">Previous · Campus Help</a><a href="highway.html">Next · Highway Racing</a></nav>
+  </main>
+  <footer class="site-footer wrap">
+    <span class="wordmark">Jasdeep Nagra</span>
+    <nav aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/resume/Jasdeep_Nagra_Resume_Summer2027.pdf">Résumé</a>
+    </nav>
+    <div class="footer-links"><a href="https://github.com/jasdeepn24">GitHub</a> <a href="https://www.linkedin.com/in/jasdeepsinghnagra/">LinkedIn</a></div>
+    <a href="../">Career &amp; Portfolio Lab</a>
+  </footer>
+</body>
+</html>

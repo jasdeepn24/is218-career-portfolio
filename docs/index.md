@@ -14,8 +14,9 @@ A small research notebook connecting employer expectations to Business & Informa
 
 - [Job Research](./job-research.md): four official employer postings, qualifications, locations, and availability caveats.
 - [Career Comparison](./career-comparison.md): two possible directions, realistic entry routes, and learning gaps.
-- [Portfolio Plan](./portfolio-plan.md): an audience, design options, ethical choices, and testable user stories for a future portfolio.
+- [Portfolio Plan](./portfolio-plan.md): current Review 4 acceptance criteria and the earlier design plans.
 - [Portfolio Integrated Build](./planning/integrated-build.md) documents the published portfolio, my contributions, and Review 3 testing.
+- [Portfolio Review 4 — Improve and Hand Off](./planning/review-4.md) covers the project-led redesign, verification and handoff.
 
 ## Evidence rules
 

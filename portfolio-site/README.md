@@ -42,6 +42,6 @@ cp -R portfolio-site/. docs/.vitepress/dist/portfolio/
 npm run docs:preview -- --port 4178
 ```
 
-Open <http://127.0.0.1:4178/is218-career-portfolio-research/portfolio/>. The Career & Portfolio Lab link returns to the research site at the repository root.
+Open <http://127.0.0.1:4178/is218-career-portfolio/portfolio/>. The Career & Portfolio Lab link returns to the research site at the repository root.
 
 Evidence-First is the default. Use **Case-Study Notebook view** in the footer to see the same content in a narrower reading column. **Return to Evidence-First** restores the selected layout. The About me section near the bottom can sit beside a headshot when one is available.

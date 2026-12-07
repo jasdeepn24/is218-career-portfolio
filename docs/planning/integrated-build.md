@@ -2,7 +2,7 @@
 
 **IS218 Review 3 · Jasdeep Nagra**
 
-[Open the published portfolio](https://jasdeepn24.github.io/is218-career-portfolio-research/portfolio/) · [GitHub repository](https://github.com/jasdeepn24/is218-career-portfolio-research) · [Review 3 testing evidence](https://github.com/jasdeepn24/is218-career-portfolio-research/blob/main/portfolio-site/TESTING.md#review-3-refinement-checks)
+[Open the published portfolio](https://jasdeepn24.github.io/is218-career-portfolio/portfolio/) · [GitHub repository](https://github.com/jasdeepn24/is218-career-portfolio) · [Review 3 testing evidence](https://github.com/jasdeepn24/is218-career-portfolio/blob/main/portfolio-site/TESTING.md#review-3-refinement-checks)
 
 ## Design decision
 
@@ -10,15 +10,15 @@ I chose Evidence-First so an internship recruiter can see my focus, open my rés
 
 ## My contributions
 
-- **Highway Game:** I set the scope, playtested the driving, and kept the original keyboard controls after both approaches passed the same five checks. I used Codex to help build and test the project. [Highway Game build record](https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html#verification)
+- **Highway Game:** I set the scope, playtested the driving, and kept the original keyboard controls after both approaches passed the same five checks. I used Codex to help build and test the project. [Highway Game build record](https://jasdeepn24.github.io/is218-highway-game/planning/integrated-build.html#verification)
 - **Campus Help:** I worked on the homepage branding and navigation, including linking Browse Services to Wix Bookings.
 - **Rock Paper Scissors:** I included the smaller coursework project with a finished-round screenshot and links to its source and tests.
 
 ## What I checked
 
-The portfolio record documents desktop and 375 px layouts, keyboard navigation, switching between layout options, links and screenshots, and opening and downloading the résumé. It also records the fix for the 404 when navigating from the Lab to the portfolio. [Verification notes](https://github.com/jasdeepn24/is218-career-portfolio-research/blob/main/portfolio-site/TESTING.md#review-3-refinement-checks)
+The portfolio record documents desktop and 375 px layouts, keyboard navigation, switching between layout options, links and screenshots, and opening and downloading the résumé. It also records the fix for the 404 when navigating from the Lab to the portfolio. [Verification notes](https://github.com/jasdeepn24/is218-career-portfolio/blob/main/portfolio-site/TESTING.md#review-3-refinement-checks)
 
-[Issue #2](https://github.com/jasdeepn24/is218-career-portfolio-research/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. Portfolio-specific peer feedback is still pending.
+[Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. Portfolio-specific peer feedback is still pending.
 
 ## Remaining work
 

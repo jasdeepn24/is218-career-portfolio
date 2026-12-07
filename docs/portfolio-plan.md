@@ -1,6 +1,35 @@
 # Portfolio Plan
 
-A proposal for a future portfolio. The current four-page site is the research notebook, not the finished portfolio.
+## Review 4 specification
+
+The portfolio is for readers deciding whether to explore my work or contact me. The approved refinement keeps the gameplay-led opening and turns the two overlapping project indexes into one expandable directory. My internship gets its own page. The research Lab holds the earlier Notebook, detailed career research and unfinished coursework.
+
+| ID | User story | Functional requirement and acceptance check |
+| --- | --- | --- |
+| 1 | I want to find a project, person or résumé from any story. | All nine current pages share Home, Projects, Experience, About, Contact and a direct résumé PDF link. Include name, professional descriptor, approved profiles, descriptive title and description, and a cream-on-green JN favicon. Each footer links the main destinations, profiles, résumé and Lab. |
+| 2 | I want a reason to read past the homepage. | Lead with Highway Racing, the existing screenshot and a working article link. Preview the other three projects, the internship, current learning, the person behind the work and a contact route. Use contrasting section layouts. |
+| 3 | I want to scan and then inspect the work. | Projects has exactly four keyboard-operable disclosures. Each exposes its category, scope/status, technology, contribution, decision, image or CLI excerpt, article and evidence. Plus changes to minus when opened. |
+| 4 | I want to follow the evidence and keep reading. | Retain the four article URLs, name each project's scope and evidence limits, and link the previous and next articles. Highway Racing has the most detailed development story. |
+| 5 | I want to understand the internship and career direction. | Experience explains the documented dashboard measures and sponsorship work. About includes degree, minor, interests, skills and learning goals. Contact links approved profiles and the original PDF. |
+| 6 | I want the site to work with touch or a keyboard. | Check nine pages at phone, tablet and desktop widths (375, 768, 1280 px) for horizontal overflow. Check a keyboard path through the mobile menu, skip link and project disclosure, visible focus, and menu/summary targets at least 44 px high. Use no interaction animation. |
+| 7 | I want old links and evidence to remain usable. | Old Work and Case Studies URLs lead to Projects and Background leads to About. Check local links/assets beneath the Pages prefix, unchanged PDF bytes, and the archived Notebook link from the Lab. Keep Studio's status in academic records only. |
+| 8 | I want to tell verified work from plans. | Build the production output, distinguish project tests from portfolio checks, and record actual results and pending checks in the handoff. Keep publication pending owner approval. |
+
+Design references reviewed for their story-led opening, collapsible project summaries and responsive navigation: [professor's site](https://keithwilliams.org/), [repository](https://github.com/kaw393939/kaw393939.github.io) and [responsive CSS](https://github.com/kaw393939/kaw393939.github.io/blob/main/docs/.vitepress/theme/style.css). Use original text, styling and branding with the existing palette.
+
+### Final masthead and interview criteria
+
+As a visitor, I want Jasdeep’s name to be easy to spot while the navigation stays predictable. Use the existing serif face at 44–56 CSS px on desktop, targeting 52 px at 1280 px. Scale the name down at 768 and 375 px. At each width check that the name, descriptor, profile links and navigation fit without overlap or horizontal overflow. Keep a rule between the masthead and navigation.
+
+As an interviewer, I want to open the featured project from Home and reach its screenshot, local setup and recorded checks from the article opening. Check this path and then navigate to Projects, Experience and About. At a 1280 px screen-sharing viewport, article body text and captions should be at least 16 CSS px. Keep the project articles and internship context usable for recruiters as well as the interview.
+
+### Earlier Review 4 draft
+
+The first local draft used Home, Work, Case Studies, Background and Contact. The owner's visual review led to the revised structure above.
+
+## Historical planning record
+
+The following is the original plan leading into Review 2. Review 3 selected Evidence-First and kept the Notebook comparison. Its [Integrated Build record](./planning/integrated-build.md) preserves that decision. The single-page architecture and student-centered opening below describe the earlier direction.
 
 ## Target reader
 
@@ -123,7 +152,7 @@ No new formatting/linting dependencies are justified for this planning edit. Kee
 | Current documentation | `npm ci` | Fresh checkout or lockfile change; use the existing lockfile. |
 | Current documentation | `npm run docs:dev` | While editing; inspect page structure and navigation. |
 | Current documentation | `npm run docs:build` | After edits and before review; VitePress checks page links. Check fragment/asset targets separately. |
-| Current documentation | `npm run docs:preview -- --port 4174` | Inspect the built site at `/is218-career-portfolio-research/` when visual review is needed. |
+| Current documentation | `npm run docs:preview -- --port 4174` | Inspect the built site at `/is218-career-portfolio/` when visual review is needed. |
 | Both repositories | `git diff --check` plus diff/content review | Before review: whitespace, accuracy, status labels and privacy. |
 | Future portfolio only | `python3 -m http.server 8000` from its root | Local manual acceptance checks after HTML/CSS changes. No bundler required. |
 | Future portfolio, conditional | `node --test` | After adding/changing meaningful JavaScript logic and its tests; also in future CI. |
@@ -143,3 +172,17 @@ The existing GitHub Actions workflow installs dependencies, builds VitePress and
 - Which résumé version, LinkedIn URL and professional contact channel are approved for public use?
 - Which representative RPS test and contribution evidence can be verified, and are Campus Help/highway statuses still accurate at implementation time?
 - Who can provide peer feedback, and what course deadline should determine iteration dates?
+
+## Final project evidence requirements
+
+Portfolio Issue #7 defines the final interview pass. In about five minutes, a reviewer should be able to start on Home and reach Highway Racing, Harbor Helpers and the Python OOP Calculator directly. Projects must list all five entries in the same priority order, and the article links must form a complete previous/next cycle.
+
+- Highway Racing must cite the implemented Review 4 revision, separate automated, simulated and owner-reported controller checks, and label any earlier imagery by version.
+- Harbor Helpers must give request tracking its own URL and put the individual contribution record and implementation PR near the opening. Attribute intake and coordinator work to teammates and identify individual and team test totals separately.
+- Real screenshots must show supported functionality and fictional data. Current Daytime gameplay and a confirmed receipt are the priority. Record unavailable or unsafe captures as pending.
+- Verify project links, assets and résumé under the renamed Pages base. Check the header, disclosure controls, focus and overflow at 375, 768 and 1280 CSS px, then run the production build and diff check.
+- Record the classmate’s original task, observation, resulting change and retry only when those details are available. Provide a stable Improve and Hand Off anchor.
+
+### Screenshot follow-up requirements
+
+Use a current Daytime chase-camera capture on Home and the confirmed Harbor Helpers receipt on its project preview. Add Sunset, game setup, saved results, the supported simulated-controller keyboard, the pending receipt and volunteer intake near the matching article sections. Add the coordinator view if useful. Capture actual application screens with fictional data, preserve existing databases, and use optimized images with descriptive alt text and captions. Verify image loads and layout at 375, 768 and 1280 CSS px and open the Improve and Hand Off anchor in the production preview.
