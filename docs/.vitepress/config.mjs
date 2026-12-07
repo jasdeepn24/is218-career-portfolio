@@ -3,7 +3,7 @@ export default defineConfig({
   title: 'Career & Portfolio Lab',
   description: 'NJIT IS218 career research and portfolio planning.',
   lang: 'en-US',
-  base: '/is218-career-portfolio-research/',
+  base: '/is218-career-portfolio/',
   head: [['meta', { name: 'robots', content: 'noindex, nofollow' }]],
   themeConfig: {
     nav: [

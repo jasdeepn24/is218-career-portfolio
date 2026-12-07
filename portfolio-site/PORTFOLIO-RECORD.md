@@ -14,7 +14,7 @@ There is one `index.html` content source and one shared stylesheet. No duplicate
 | Project | Current scope | Evidence and remaining confirmation |
 | --- | --- | --- |
 | RPS | Completed scoped course-starter project; one round and replay, without persistence | Existing pinned source, nine outcome tests, request test, browser replay test, SPEC work record, and successful CI link preserved. Student review activities are supported by SPEC. Exact coding/AI division and personal reflections remain to be confirmed. |
-| Highway Game | Implemented Three.js gameplay, Flask authentication, and SQLite saved results | [Merged PR #4](https://github.com/jasdeepn24/is218-highway-game-research/pull/4) and [game-app README at merge revision](https://github.com/jasdeepn24/is218-highway-game-research/blob/083fb3b45c0b62054029626fe67983a0f535ca4b/game-app/README.md) inspected. PR records 51 backend tests, 9 frontend tests, builds and browser verification. No new game tests run for this portfolio. Controllers and full account maintenance deferred. Individual contribution/AI division and personal lessons need confirmation. |
+| Highway Game | Implemented Three.js gameplay, Flask authentication, and SQLite saved results | [Merged PR #4](https://github.com/jasdeepn24/is218-highway-game/pull/4) and [game-app README at merge revision](https://github.com/jasdeepn24/is218-highway-game/blob/083fb3b45c0b62054029626fe67983a0f535ca4b/game-app/README.md) inspected. PR records 51 backend tests, 9 frontend tests, builds and browser verification. No new game tests run for this portfolio. Controllers and full account maintenance deferred. Individual contribution/AI division and personal lessons need confirmation. |
 | Campus Help | IT310 group student-services marketplace using a Wix-based plan; in development | Coursework planning and owner description support scope. Personal role, deliverables, lessons, and approved Wix artifact/link pending. No completed marketplace or tested features claimed. |
 
 ## Résumé, About, Skills, and professional links
@@ -43,13 +43,13 @@ See `TESTING.md` for actual checks and limits. The draft has both presentation o
 
 **IS218 Review 3 · December 2, 2026**
 
-- [Professional portfolio](https://jasdeepn24.github.io/is218-career-portfolio-research/portfolio/) — the Review 3 version will appear there after the Pages deployment.
-- [Portfolio repository](https://github.com/jasdeepn24/is218-career-portfolio-research) · [Review 3 verification](./TESTING.md#review-3-verification)
-- [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio-research/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. New portfolio peer feedback is pending.
+- [Professional portfolio](https://jasdeepn24.github.io/is218-career-portfolio/portfolio/) — the Review 3 version will appear there after the Pages deployment.
+- [Portfolio repository](https://github.com/jasdeepn24/is218-career-portfolio) · [Review 3 verification](./TESTING.md#review-3-verification)
+- [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. New portfolio peer feedback is pending.
 
 I chose Evidence-First because an internship recruiter can see my focus, open my résumé, and reach a project in the first few links. The featured project pairs an actual screenshot with short descriptions of what I did and how it was checked. The Notebook uses the same content in one column for a longer read and remains available in the footer.
 
-Highway Game is the featured individual project. I set its scope, playtested the driving, and kept the original keyboard controls after both approaches passed the same checks. I used Codex to help build and test the project. The [Highway Game build record](https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html#verification) documents 26 passing frontend tests and 58 passing backend tests from that project. Campus Help is an IT310 group project. My contribution covered homepage branding and navigation, including the Browse Services link to Wix Bookings. RPS remains smaller coursework with source and test links. IS218 Group Customer Studio is **Not started**.
+Highway Game is the featured individual project. I set its scope, playtested the driving, and kept the original keyboard controls after both approaches passed the same checks. I used Codex to help build and test the project. The [Highway Game build record](https://jasdeepn24.github.io/is218-highway-game/planning/integrated-build.html#verification) documents 26 passing frontend tests and 58 passing backend tests from that project. Campus Help is an IT310 group project. My contribution covered homepage branding and navigation, including the Browse Services link to Wix Bookings. RPS remains smaller coursework with source and test links. IS218 Group Customer Studio is **Not started**.
 
 For Review 4, add my approved headshot, collect portfolio-specific feedback, and update Group Customer Studio when work begins. Check the published portfolio after deployment. My full career reflection stays in Canvas.
 
@@ -66,3 +66,7 @@ The calculator article uses an actual CLI transcript to show recovery from a bad
 ### Final masthead and interview refinement
 
 The larger serif name gives the header a clear identity while the featured game remains the opening story. The descriptor and profile links sit beside a separate navigation row. I moved the Highway Racing source, local setup and test evidence beside the introduction so they are easy to find while discussing the build. The capture and test counts still describe the Review 3 version of the game.
+
+### Final project evidence and interview flow
+
+I kept Highway Racing first and put Harbor Helpers and the calculator next so I can move from a project I directed to one I contributed to as part of a team, then explain a smaller coding example. The Harbor article puts the receipt contribution record and implementation PR at the top. The Racing article gives the current implementation and tests their own links and identifies the older visual by review. The calculator keeps its original terminal evidence. Portfolio Issue #7 lists the planned improvements. Specific classmate observations and the retry are awaiting documentation.

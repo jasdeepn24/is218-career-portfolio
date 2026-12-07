@@ -105,3 +105,16 @@ The browser check used viewport emulation. A physical phone, screen reader, owne
 December 6, 2026. The production build passed. In the in-app browser, the Home masthead measured 33.9 px at 375 px, 41.76 px at 768 px and 52 px at 1280 px. The header had no overlaps or horizontal overflow at those widths, including with the compact menu open. Escape closed the compact menu and returned focus to its button with a 3 px outline.
 
 From Home, the featured link opened Highway Racing with its gameplay image loaded and the source/setup and Review 3 test links visible in the article opening. At 1280 px, article body text measured 17 px and the image caption measured 16 px. The primary navigation then opened Projects, Experience, About, Contact and Home. These checks used an emulated viewport. A live screen-sharing rehearsal remains pending.
+
+## Final project update verification
+
+- Built the VitePress output and copied the portfolio using the Pages workflow’s copy step. Checked 14 served HTML files, 21 distinct local destinations, internal fragments, image alt text, matching résumé bytes and the five-article previous/next cycle under the renamed base path.
+- In the production preview, Home, Projects and all five articles fit at 375, 768 and 1280 CSS px in the in-app browser (21 visits). The compact menu appeared at phone and tablet widths. Enter changed each project summary’s state with a browser focus outline. On mobile, Enter opened the menu and Escape restored the button’s 3 px focus outline.
+- The renamed live Pages roots and existing public portfolio returned HTTP 200. Of 27 unique external portfolio destinations checked without fragments, 26 returned HTTP 200, including GitHub, the project evidence and setup pages, and Campus Help. LinkedIn returned HTTP 999, leaving a manual profile check.
+- The application test totals in the case studies come from project records. Portfolio verification used those records. Current project screenshots and classmate retry evidence are pending.
+
+## Screenshot follow-up verification
+
+- Captured nine WebP images in-browser from the separate local demo instances. Verified the Daytime and Sunset chase-camera images, setup, dashboard with one saved run, and registration keyboard opened by the existing simulation fixture. In Harbor Helpers, confirmed a fictional Garden crew request and checked that the same receipt contained the original pending event and the recorded confirmation. The intake and coordinator views show the surrounding workflow.
+- Verified Home, Projects and both project articles at 375, 768 and 1280 CSS px. Each page fit within the viewport. Checked all new images after bringing them into view, with nonzero intrinsic widths, descriptive alternative text and image bounds within the viewport. Expanded the other project disclosures at 375 px and confirmed their thumbnails loaded as well.
+- The production build and `git diff --check` passed. The fresh preview opened Improve and Hand Off at its section anchor. These checks used demo data and the existing controller simulation. The project test suites were outside this portfolio verification.

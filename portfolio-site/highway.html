@@ -28,32 +28,39 @@
   <main class="wrap" id="main" tabindex="-1">
 
     <article>
-    <header class="page-intro">
-      <p class="eyebrow">Highway Racing · Individual project · Runs locally</p>
-      <h1>After the finish line</h1>
-      <p class="lead">How the original 20-second driving challenge grew into a game with private results.</p>
-      <div class="actions">
-        <a href="https://github.com/jasdeepn24/is218-highway-game-research/tree/main/game-app#install-and-run-on-mac">Source and local setup</a>
-        <a href="https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html#verification">Review 3 test results</a>
-      </div>
-    </header>
-      <figure><img class="story-image" src="assets/highway-gameplay.webp" width="940" height="718" alt="A blue player car centered between the lane markers in Highway Game"><figcaption>Local gameplay from the Review 3 build.</figcaption></figure>
+      <header class="page-intro">
+        <p class="eyebrow">Highway Racing · Individual project · Runs locally</p>
+        <h1>After the finish line</h1>
+        <p class="lead">A 3D driving game where you pick a traffic challenge, finish a run and return to a private dashboard to see how you did.</p>
+        <div class="actions">
+          <a href="https://github.com/jasdeepn24/is218-highway-game/blob/codex/review4-visual-upgrade/game-app/README.md">Run locally / Setup instructions</a>
+          <a href="https://github.com/jasdeepn24/is218-highway-game/commit/21072a4">Review 4 source</a>
+          <a href="https://github.com/jasdeepn24/is218-highway-game/blob/codex/review4-visual-upgrade/docs/planning/review-4.md#local-verification-for-issue-7">Review 4 testing</a>
+          <a href="https://github.com/jasdeepn24/is218-highway-game/issues/7">Issue #7 and handoff</a>
+        </div>
+      </header>
+      <figure><img class="story-image" src="assets/highway-daytime.webp" width="1280" height="720" alt="Orange car on a three-lane mountain highway with traffic ahead in Daytime mode"><figcaption>Daytime from the chase camera during a Review 4 demo run.</figcaption></figure>
       <div class="prose">
-        <h2>A game for a quick break</h2>
-        <p>For the Review 3 build, I kept the drive short on purpose. The player steers around moving traffic on a three-lane road, then decides whether to save the result. I set the scope, playtested the driving, and used Codex to help implement and test the game and account features.</p>
-        <h2>Choosing the controls</h2>
-        <p>I compared the original keyboard handler with a second version that separated input into strategies. Both passed the same five checks. I kept the original because the extra structure didn’t change what players could do.</p>
-        <h2>What happens to a saved run?</h2>
-        <p>Three.js draws the road and traffic. Once the drive ends, Flask handles the account and SQLite stores the result. A returning player can see their run count, best score, and recent results on a private dashboard. Changing a display name or password keeps the scores tied to the same account.</p>
-        <p>The Review 3 build record reports 26 passing frontend tests and 58 passing backend tests. Its checks cover cases that are easy to miss during a drive, including duplicate saves and one player trying to see another player’s results.</p>
-        <h2>Giving a returning player something to see</h2>
-        <p>A first-time player has no scores. The dashboard needs to handle that visit as well as it handles someone returning after several drives. Once a result is saved, a best score gives the player a target while recent runs show how individual attempts went.</p>
-        <p>Saving also raises a question the driving controls never have to answer: who owns this result? The project checks for a second user viewing someone else’s history and for the same run being submitted twice. Those checks protect what a player sees in their history. It should show their own runs, and each saved run should appear once.</p>
-
+        <h2>From 20 seconds to a full minute</h2>
+        <p>The original version was a 20-second drive. In Review 4, the 60-Second Challenge lets players steer, accelerate and brake through Light, Medium, Heavy or Extreme traffic at speeds up to 180 km/h. I worked on a lower chase camera, smoother steering and more distinct vehicles and roads. Players can pick Daytime or Sunset and choose orange, red, blue or white before starting.</p>
+        <p>Three.js draws the road, cars and scenery. JavaScript updates traffic, controls and collisions. Flask handles registration, sign-in, account settings and the API that validates and saves completed results. SQLite keeps account data and results. The server checks whether a result can be accepted. Players still drive in the browser. After signing back in, a player can see their own best score and recent runs. A display name change keeps the same history.</p>
+        <figure><img src="assets/highway-setup.webp" width="1280" height="720" alt="Highway Racing setup with Traffic, Environment and Car Color selectors" loading="lazy"><figcaption>Before driving, choose the traffic difficulty, environment and car color.</figcaption></figure>
+        <figure><img src="assets/highway-sunset.webp" width="1280" height="720" alt="Chase-camera view of the orange car on the highway under a warm sunset sky" loading="lazy"><figcaption>Sunset changes the light and scenery during the same driving challenge.</figcaption></figure>
+        <figure><img src="assets/highway-results.webp" width="1280" height="720" alt="Demo results dashboard showing one saved Medium run and a best score of 219" loading="lazy"><figcaption>The private dashboard shows the demo driver’s saved run and best score.</figcaption></figure>
+        <h2>Deciding where complexity helps</h2>
+        <p>I set the scope, wrote acceptance checks, compared alternatives and used Codex to help implement the changes. I reviewed the code and playtested the app. The original keyboard handler and a Strategy-pattern alternative passed five equivalent checks, so I kept the simpler handler. I put the extra work into things a player could feel, like steadier steering and openings in traffic they could read.</p>
+        <h2>Using a controller beyond the road</h2>
+        <p>My Xbox playtest showed I could drive but still needed a computer keyboard to enter account details. The shared on-screen keyboard now works in registration, sign-in and account settings. The D-pad moves between keys, and the left stick can move a cursor. It supports letters, numbers, symbols and Backspace. Done applies the edit, Cancel discards it, and both return focus to the field. Password edits stay masked, and ordinary mouse and keyboard entry still works.</p>
+        <p><a href="https://github.com/jasdeepn24/is218-highway-game/blob/codex/review4-visual-upgrade/docs/research/controllers.md#account-text-entry">Controller design and checks</a></p>
+        <figure><img src="assets/highway-xbox-keyboard.webp" width="1280" height="720" alt="On-screen username keyboard with letter, number, symbol and editing controls" loading="lazy"><figcaption>The project’s simulated Xbox controller opened this keyboard on the registration page.</figcaption></figure>
+        <h2>Making Extreme reward braking</h2>
+        <p>Extreme initially felt too forgiving when I held the accelerator. Staggering cars across lanes and varying their speeds gave drivers a reason to brake or plan an overtake. Across the same 100 simulation seeds, a full-throttle driver that steered late went from finishing all 100 to finishing zero. A delayed driver that could brake still finished all 100. Those results describe scripted drivers on fixed seeds. Human play varies with visibility and reaction time.</p>
+        <h2>What the checks cover</h2>
+        <p>The project recorded 52 passing frontend tests and 69 passing Flask tests, plus both production builds, a simulated Chrome controller walkthrough and the traffic comparisons. Regression checks cover owner-only history, duplicate saves and persistence. My later Issue #7 handoff reports successful Xbox One S text entry and harder Extreme traffic in physical play. The detailed hardware checklist, autofill and screen-reader checks have remaining items. An independent classmate retest of the full saved-result workflow is still undocumented.</p>
         <p><a href="projects.html">All projects</a></p>
       </div>
     </article>
-  <nav class="article-nav" aria-label="Adjacent projects"><a href="calculator.html">Previous · Python OOP Calculator</a><a href="campus-help.html">Next · Campus Help</a></nav>
+  <nav class="article-nav" aria-label="Adjacent projects"><a href="rps.html">Previous · Rock Paper Scissors</a><a href="harbor-helpers.html">Next · Harbor Helpers</a></nav>
   </main>
   <footer class="site-footer wrap">
     <span class="wordmark">Jasdeep Nagra</span>

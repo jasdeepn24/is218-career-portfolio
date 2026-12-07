@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects and case studies | Jasdeep Nagra</title>
-  <meta name="description" content="Explore four projects through gameplay, interface captures, a calculator demonstration and the decisions behind each.">
+  <meta name="description" content="Explore five projects through gameplay, interface captures, a calculator demonstration and the decisions behind each.">
   <link rel="icon" href="assets/jn.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
   <link rel="stylesheet" href="assets/css/editorial.css">
@@ -31,9 +31,27 @@
       <details id="highway" open>
         <summary><span><small>Individual game · Local build</small><strong>Highway Racing</strong></span><span class="mark" aria-hidden="true"></span></summary>
         <div class="project-body">
-          <div><img src="assets/highway-gameplay.webp" width="940" height="718" alt="A blue player car centered between the lane markers in Highway Game"></div>
-          <div><p class="eyebrow">Three.js, Flask and SQLite</p><p>I set the scope for the original three-lane drive and playtested the controls around moving traffic. Giving each player a private score history meant the project had to handle what happened after a run, too.</p><p>I kept the simpler keyboard handler after comparing two approaches on the same five checks. The article follows the documented Review 3 build.</p>
-            <div class="actions"><a href="highway.html">Read the Highway Racing story</a> <a href="https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html">Build notes</a></div>
+          <div><img src="assets/highway-daytime.webp" width="1280" height="720" alt="Orange car on a three-lane mountain highway with traffic ahead in Daytime mode"></div>
+          <div><p class="eyebrow">Three.js, Flask and SQLite</p><p>Pick a 60-second traffic challenge, drive with a keyboard or controller and compare saved results in a private dashboard.</p><p>I scoped and playtested the game, compared input designs and refined Extreme traffic.</p>
+            <div class="actions"><a href="highway.html">Read the Highway Racing story</a> <a href="https://github.com/jasdeepn24/is218-highway-game/issues/7">Review 4 handoff</a></div>
+          </div>
+        </div>
+      </details>
+      <details id="harbor-helpers">
+        <summary><span><small>Team project · Runs locally</small><strong>Harbor Helpers</strong></span><span class="mark" aria-hidden="true"></span></summary>
+        <div class="project-body">
+          <figure><img src="assets/harbor-confirmed.webp" width="1280" height="884" alt="Confirmed Garden crew receipt for Demo Sparrow showing the submission and confirmation in the status history" loading="lazy"><figcaption>The confirmed receipt shows who requested the shift and when the coordinator made the decision.</figcaption></figure>
+          <div><p class="eyebrow">Python, Flask, SQLite and Jinja</p><p>Volunteers can request a shift and check the outcome after a coordinator makes a decision. I designed the receipt to explain the current status and show its saved history.</p>
+            <div class="actions"><a href="harbor-helpers.html">Read the Harbor Helpers story</a> <a href="https://github.com/dlg309/Group-Customer-Studio/pull/2">My implementation PR</a></div>
+          </div>
+        </div>
+      </details>
+      <details id="calculator">
+        <summary><span><small>Python coursework · Local CLI</small><strong>Python OOP Calculator</strong></span><span class="mark" aria-hidden="true"></span></summary>
+        <div class="project-body">
+          <div><div class="terminal-preview"><code>&gt; history<br>Calculation History<br>1. Add: 2, 3 = 5</code></div></div>
+          <div><p class="eyebrow">Python and pytest</p><p>I built a calculator in stages, starting with addition and ending with a command-line session that can subtract and keep a numbered history.</p><p>The CLI validates the operands and result before storing a calculation. A failed entry leaves history alone and the next command can still succeed.</p>
+            <div class="actions"><a href="calculator.html">Read the Python OOP Calculator story</a> <a href="https://github.com/jasdeepn24/is218_oop_calculator/blob/260cf8057a0ba37668081e38a09a0a38e596cd3e/calculator/cli.py">CLI source</a></div>
           </div>
         </div>
       </details>
@@ -52,15 +70,6 @@
           <div><img src="assets/rps-gameplay.webp" width="960" height="590" alt="Completed Rock Paper Scissors round showing Scissors beating Paper and the three replay buttons" loading="lazy"></div>
           <div><p class="eyebrow">Python and browser tests</p><p>I worked on the winner rules and checked all nine ordered pairs. The finished round shows both moves, so a player can see why they won, tied or lost.</p><p>Keeping each round independent made replay a small interaction I could check with Tab and Enter.</p>
             <div class="actions"><a href="rps.html">Read the Rock Paper Scissors story</a> <a href="https://github.com/jasdeepn24/is218_rps_game/blob/f7dbcd0684b0cbcff0a998ef6dd17bac866ae027/tests/test_game.py">Rule tests</a></div>
-          </div>
-        </div>
-      </details>
-      <details id="calculator">
-        <summary><span><small>Python coursework · Local CLI</small><strong>Python OOP Calculator</strong></span><span class="mark" aria-hidden="true"></span></summary>
-        <div class="project-body">
-          <div><div class="terminal-preview"><code>&gt; history<br>Calculation History<br>1. Add: 2, 3 = 5</code></div></div>
-          <div><p class="eyebrow">Python and pytest</p><p>I built a calculator in stages, starting with addition and ending with a command-line session that can subtract and keep a numbered history.</p><p>The CLI validates the operands and result before storing a calculation. A failed entry leaves history alone and the next command can still succeed.</p>
-            <div class="actions"><a href="calculator.html">Read the Python OOP Calculator story</a> <a href="https://github.com/jasdeepn24/is218_oop_calculator/blob/260cf8057a0ba37668081e38a09a0a38e596cd3e/calculator/cli.py">CLI source</a></div>
           </div>
         </div>
       </details>

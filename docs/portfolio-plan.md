@@ -152,7 +152,7 @@ No new formatting/linting dependencies are justified for this planning edit. Kee
 | Current documentation | `npm ci` | Fresh checkout or lockfile change; use the existing lockfile. |
 | Current documentation | `npm run docs:dev` | While editing; inspect page structure and navigation. |
 | Current documentation | `npm run docs:build` | After edits and before review; VitePress checks page links. Check fragment/asset targets separately. |
-| Current documentation | `npm run docs:preview -- --port 4174` | Inspect the built site at `/is218-career-portfolio-research/` when visual review is needed. |
+| Current documentation | `npm run docs:preview -- --port 4174` | Inspect the built site at `/is218-career-portfolio/` when visual review is needed. |
 | Both repositories | `git diff --check` plus diff/content review | Before review: whitespace, accuracy, status labels and privacy. |
 | Future portfolio only | `python3 -m http.server 8000` from its root | Local manual acceptance checks after HTML/CSS changes. No bundler required. |
 | Future portfolio, conditional | `node --test` | After adding/changing meaningful JavaScript logic and its tests; also in future CI. |
@@ -172,3 +172,17 @@ The existing GitHub Actions workflow installs dependencies, builds VitePress and
 - Which résumé version, LinkedIn URL and professional contact channel are approved for public use?
 - Which representative RPS test and contribution evidence can be verified, and are Campus Help/highway statuses still accurate at implementation time?
 - Who can provide peer feedback, and what course deadline should determine iteration dates?
+
+## Final project evidence requirements
+
+Portfolio Issue #7 defines the final interview pass. In about five minutes, a reviewer should be able to start on Home and reach Highway Racing, Harbor Helpers and the Python OOP Calculator directly. Projects must list all five entries in the same priority order, and the article links must form a complete previous/next cycle.
+
+- Highway Racing must cite the implemented Review 4 revision, separate automated, simulated and owner-reported controller checks, and label any earlier imagery by version.
+- Harbor Helpers must give request tracking its own URL and put the individual contribution record and implementation PR near the opening. Attribute intake and coordinator work to teammates and identify individual and team test totals separately.
+- Real screenshots must show supported functionality and fictional data. Current Daytime gameplay and a confirmed receipt are the priority. Record unavailable or unsafe captures as pending.
+- Verify project links, assets and résumé under the renamed Pages base. Check the header, disclosure controls, focus and overflow at 375, 768 and 1280 CSS px, then run the production build and diff check.
+- Record the classmate’s original task, observation, resulting change and retry only when those details are available. Provide a stable Improve and Hand Off anchor.
+
+### Screenshot follow-up requirements
+
+Use a current Daytime chase-camera capture on Home and the confirmed Harbor Helpers receipt on its project preview. Add Sunset, game setup, saved results, the supported simulated-controller keyboard, the pending receipt and volunteer intake near the matching article sections. Add the coordinator view if useful. Capture actual application screens with fictional data, preserve existing databases, and use optimized images with descriptive alt text and captions. Verify image loads and layout at 375, 768 and 1280 CSS px and open the Improve and Hand Off anchor in the production preview.
