@@ -99,3 +99,9 @@ December 4, 2026. Local production preview under `/is218-career-portfolio-resear
 | Calculator evidence | Read the README, arithmetic, history, CLI and CLI tests at revision `260cf80`. Ran the arithmetic, history and CLI modules with scripted input. The CLI rejected hello, showed empty history, added 2 and 3, and listed only the result of 5. The article reproduces that output. The calculator test suite was not rerun. |
 
 The browser check used viewport emulation. A physical phone, screen reader, owner visual review, new peer feedback and a post-release check of the public URLs remain outside these results. Earlier project test counts belong to their respective project records.
+
+## Final Review 4 masthead checks
+
+December 6, 2026. The production build passed. In the in-app browser, the Home masthead measured 33.9 px at 375 px, 41.76 px at 768 px and 52 px at 1280 px. The header had no overlaps or horizontal overflow at those widths, including with the compact menu open. Escape closed the compact menu and returned focus to its button with a 3 px outline.
+
+From Home, the featured link opened Highway Racing with its gameplay image loaded and the source/setup and Review 3 test links visible in the article opening. At 1280 px, article body text measured 17 px and the image caption measured 16 px. The primary navigation then opened Projects, Experience, About, Contact and Home. These checks used an emulated viewport. A live screen-sharing rehearsal remains pending.

@@ -10,6 +10,10 @@ Use the [eight acceptance criteria](../portfolio-plan.md#review-4-specification)
 
 Keep the original screenshots, résumé, Review 3 release and research records. Old Work, Case Studies and Background URLs must still lead readers to the right content. The final information architecture is Home, Projects, Experience, About and Contact plus the direct résumé PDF.
 
+## Final refinement plan
+
+Use checkpoint `14eb8e8` as the starting point. Apply the [masthead and interview criteria](../portfolio-plan.md#final-masthead-and-interview-criteria) before editing the portfolio. Enlarge the shared header name, give the supporting text and navigation space, and bring the featured story’s setup and test links beside its opening. Review the other pages for changes needed to support the same interview path. Verify the production preview at phone, tablet and desktop widths. Updated gameplay images and completed group-project details are awaiting owner-provided evidence.
+
 ## Project stories and contributions
 
 | Project | What the article documents |
@@ -27,6 +31,12 @@ The production build passed. In the local preview, all five primary navigation l
 
 See the [Review 4 testing record](https://github.com/jasdeepn24/is218-career-portfolio-research/blob/main/portfolio-site/TESTING.md#review-4-verification) after release, or open the Review 4 section of `portfolio-site/TESTING.md` in this checkout. Project test counts in the articles are historical. The calculator transcript is a focused demonstration of one input sequence.
 
+## Final refinement results
+
+The shared masthead measured 52 px on desktop and scaled down at tablet and phone widths. The featured Highway Racing article now opens with the local setup and test evidence links, followed by the gameplay image. The production build passed, and the Home → Highway Racing → Projects → Experience → About navigation path worked in the local preview. The testing record gives the exact widths, readability measurements and keyboard results.
+
+Before the mock interview, rehearse the site in the actual screen-sharing setup. The updated Highway Racing captures and completed group-project details are pending.
+
 ## Feedback and handoff
 
 The professor’s feedback led to the project-led homepage, separate pages and calculator article. [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio-research/issues/2) belongs to the earlier career research review. Portfolio-specific peer feedback is pending.
@@ -39,7 +49,7 @@ From the repository root, run:
 npm run docs:build
 mkdir -p docs/.vitepress/dist/portfolio
 cp -R portfolio-site/. docs/.vitepress/dist/portfolio/
-npm run docs:preview -- --port 4174
+npm run docs:preview -- --port 4181
 ```
 
-Open `http://localhost:4174/is218-career-portfolio-research/portfolio/`. After approval, merge through the normal review process, verify the deployed portfolio and documentation, then submit the published `/planning/review-4.html` page under the research site's base URL.
+Open `http://localhost:4181/is218-career-portfolio-research/portfolio/`. After approval, merge through the normal review process, verify the deployed portfolio and documentation, then submit the published `/planning/review-4.html` page under the research site's base URL.

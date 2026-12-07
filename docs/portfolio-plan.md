@@ -17,6 +17,12 @@ The portfolio is for readers deciding whether to explore my work or contact me. 
 
 Design references reviewed for their story-led opening, collapsible project summaries and responsive navigation: [professor's site](https://keithwilliams.org/), [repository](https://github.com/kaw393939/kaw393939.github.io) and [responsive CSS](https://github.com/kaw393939/kaw393939.github.io/blob/main/docs/.vitepress/theme/style.css). Use original text, styling and branding with the existing palette.
 
+### Final masthead and interview criteria
+
+As a visitor, I want Jasdeep’s name to be easy to spot while the navigation stays predictable. Use the existing serif face at 44–56 CSS px on desktop, targeting 52 px at 1280 px. Scale the name down at 768 and 375 px. At each width check that the name, descriptor, profile links and navigation fit without overlap or horizontal overflow. Keep a rule between the masthead and navigation.
+
+As an interviewer, I want to open the featured project from Home and reach its screenshot, local setup and recorded checks from the article opening. Check this path and then navigate to Projects, Experience and About. At a 1280 px screen-sharing viewport, article body text and captions should be at least 16 CSS px. Keep the project articles and internship context usable for recruiters as well as the interview.
+
 ### Earlier Review 4 draft
 
 The first local draft used Home, Work, Case Studies, Background and Contact. The owner's visual review led to the revised structure above.

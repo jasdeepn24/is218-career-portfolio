@@ -32,6 +32,10 @@
       <p class="eyebrow">Highway Racing · Individual project · Runs locally</p>
       <h1>After the finish line</h1>
       <p class="lead">How the original 20-second driving challenge grew into a game with private results.</p>
+      <div class="actions">
+        <a href="https://github.com/jasdeepn24/is218-highway-game-research/tree/main/game-app#install-and-run-on-mac">Source and local setup</a>
+        <a href="https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html#verification">Review 3 test results</a>
+      </div>
     </header>
       <figure><img class="story-image" src="assets/highway-gameplay.webp" width="940" height="718" alt="A blue player car centered between the lane markers in Highway Game"><figcaption>Local gameplay from the Review 3 build.</figcaption></figure>
       <div class="prose">
@@ -42,11 +46,10 @@
         <h2>What happens to a saved run?</h2>
         <p>Three.js draws the road and traffic. Once the drive ends, Flask handles the account and SQLite stores the result. A returning player can see their run count, best score, and recent results on a private dashboard. Changing a display name or password keeps the scores tied to the same account.</p>
         <p>The Review 3 build record reports 26 passing frontend tests and 58 passing backend tests. Its checks cover cases that are easy to miss during a drive, including duplicate saves and one player trying to see another player’s results.</p>
-        <p><a href="https://jasdeepn24.github.io/is218-highway-game-research/planning/integrated-build.html">Read the recorded project checks</a> · <a href="https://github.com/jasdeepn24/is218-highway-game-research/tree/main/game-app#install-and-run-on-mac">Source and local setup</a></p>
         <h2>Giving a returning player something to see</h2>
         <p>A first-time player has no scores. The dashboard needs to handle that visit as well as it handles someone returning after several drives. Once a result is saved, a best score gives the player a target while recent runs show how individual attempts went.</p>
-        <p>Saving also raises a question the driving controls never have to answer: who owns this result? The project checks for a second user viewing someone else’s history and for the same run being submitted twice. Either mistake could make a perfectly good drive appear under the wrong name or count it twice.</p>
-        <h2>Running this version</h2><p>The gameplay capture and counts refer to the Review 3 build. The public build notes explain what was checked. To drive the game, follow the local setup in the source repository.</p>
+        <p>Saving also raises a question the driving controls never have to answer: who owns this result? The project checks for a second user viewing someone else’s history and for the same run being submitted twice. Those checks protect what a player sees in their history. It should show their own runs, and each saved run should appear once.</p>
+
         <p><a href="projects.html">All projects</a></p>
       </div>
     </article>

@@ -62,3 +62,7 @@ After reviewing the local build, I kept Evidence-First and the existing palette.
 Professor feedback shifted the first screen from an internship introduction to the story of a 20-second drive and its saved result. Work gives a quick visual overview, while Case Studies gives each project room for a decision and evidence. Background and Contact keep the résumé and experience easy to find. The footer retains the earlier Notebook layout for comparison.
 
 The calculator article uses an actual CLI transcript to show recovery from a bad entry. Highway Racing, Campus Help and RPS retain their project captures and documented contributions. See the [Review 4 handoff](../docs/planning/review-4.md) and [local verification](./TESTING.md#review-4-verification). Publication and portfolio peer review are pending.
+
+### Final masthead and interview refinement
+
+The larger serif name gives the header a clear identity while the featured game remains the opening story. The descriptor and profile links sit beside a separate navigation row. I moved the Highway Racing source, local setup and test evidence beside the introduction so they are easy to find while discussing the build. The capture and test counts still describe the Review 3 version of the game.
