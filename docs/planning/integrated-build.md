@@ -18,7 +18,7 @@ I chose Evidence-First so an internship recruiter can see my focus, open my rés
 
 The portfolio record documents desktop and 375 px layouts, keyboard navigation, switching between layout options, links and screenshots, and opening and downloading the résumé. It also records the fix for the 404 when navigating from the Lab to the portfolio. [Verification notes](https://github.com/jasdeepn24/is218-career-portfolio/blob/main/portfolio-site/TESTING.md#review-3-refinement-checks)
 
-[Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. Portfolio-specific peer feedback is still pending.
+[Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. The classmate later repeated the research review and confirmed that the added entry-level role made the comparison clearer. The [Review 4 handoff](./review-4.md#improve-and-hand-off) also records the confirmed portfolio retry for Issue #7.
 
 ## Remaining work
 
