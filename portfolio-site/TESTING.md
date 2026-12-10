@@ -111,10 +111,24 @@ From Home, the featured link opened Highway Racing with its gameplay image loade
 - Built the VitePress output and copied the portfolio using the Pages workflow’s copy step. Checked 14 served HTML files, 21 distinct local destinations, internal fragments, image alt text, matching résumé bytes and the five-article previous/next cycle under the renamed base path.
 - In the production preview, Home, Projects and all five articles fit at 375, 768 and 1280 CSS px in the in-app browser (21 visits). The compact menu appeared at phone and tablet widths. Enter changed each project summary’s state with a browser focus outline. On mobile, Enter opened the menu and Escape restored the button’s 3 px focus outline.
 - The renamed live Pages roots and existing public portfolio returned HTTP 200. Of 27 unique external portfolio destinations checked without fragments, 26 returned HTTP 200, including GitHub, the project evidence and setup pages, and Campus Help. LinkedIn returned HTTP 999, leaving a manual profile check.
-- The application test totals in the case studies come from project records. Portfolio verification used those records. Current project screenshots and classmate retry evidence are pending.
+- The application test totals in the case studies come from project records. Portfolio verification used those records. At this stage, current project screenshots and classmate retry evidence were pending. See the final verification below.
 
 ## Screenshot follow-up verification
 
 - Captured nine WebP images in-browser from the separate local demo instances. Verified the Daytime and Sunset chase-camera images, setup, dashboard with one saved run, and registration keyboard opened by the existing simulation fixture. In Harbor Helpers, confirmed a fictional Garden crew request and checked that the same receipt contained the original pending event and the recorded confirmation. The intake and coordinator views show the surrounding workflow.
 - Verified Home, Projects and both project articles at 375, 768 and 1280 CSS px. Each page fit within the viewport. Checked all new images after bringing them into view, with nonzero intrinsic widths, descriptive alternative text and image bounds within the viewport. Expanded the other project disclosures at 375 px and confirmed their thumbnails loaded as well.
 - The production build and `git diff --check` passed. The fresh preview opened Improve and Hand Off at its section anchor. These checks used demo data and the existing controller simulation. The project test suites were outside this portfolio verification.
+
+## December 10 final submission checks
+
+### Confirmed classmate retries
+
+- [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2#issuecomment-7576067084) — After the entry-level role was added, my classmate repeated the review of employer research and the career comparison. He confirmed that the added role made the comparison clearer.
+- [Issue #7](https://github.com/jasdeepn24/is218-career-portfolio/issues/7#issuecomment-7576067088) — My classmate reviewed the revised portfolio and project articles and confirmed that the project information, individual contributions and supporting evidence were clear.
+
+### Build and preview
+
+- The production VitePress build passed with the portfolio copied under the Pages prefix. All 28 local link and asset targets from the four changed pages returned HTTP 200 in the preview.
+- In the in-app browser, Home, Projects, Harbor Helpers and Portfolio Development fit 375 px and 1280 px viewports without horizontal scrolling. Enter opened the Harbor Helpers disclosure and followed its article link. The portfolio-development link on Projects opened the new article. All seven dated WebP images decoded with descriptive alt text.
+- The Harbor Helpers demo, team revision, contribution record, specification, PRs, issues and final CI link returned HTTP 200. The new Harbor Helpers content and portfolio-development article await portfolio deployment.
+- Harbor Helpers suite and manual results are from the project record. The final portfolio pass did not repeat those tests or the earlier 200% zoom check. Visual long-history print pagination remains open.

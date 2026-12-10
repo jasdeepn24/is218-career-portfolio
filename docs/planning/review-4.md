@@ -39,7 +39,7 @@ Before the mock interview, rehearse the site in the actual screen-sharing setup.
 
 ## Earlier feedback and handoff
 
-The professor’s feedback led to the project-led homepage, separate pages and calculator article. [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) belongs to the earlier career research review. Portfolio-specific peer feedback is pending.
+The professor’s feedback led to the project-led homepage, separate pages and calculator article. [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) belongs to the earlier career research review. See the confirmed portfolio retry under Issue #7 below.
 
 Review the homepage and articles locally before release. Keep the current game image until a replacement is approved. Add a headshot only when one is supplied, and update Group Customer Studio when work begins. The private reflection stays in Canvas.
 
@@ -74,7 +74,7 @@ The specifications were updated before implementation. The new Highway Racing ar
 
 **Earlier screenshot status.** At the time of the first final project update, the portfolio still showed a Review 3 Highway image and current captures could not be saved. See [Screenshot follow-up results](#screenshot-follow-up-results) for the latest evidence.
 
-Classmate feedback was reported as input to Issue #7. The original task, specific observation and observed retry still need to be recorded. Issue #7 describes planned work. The assisted portfolio review and the browser checks are separate from classmate evidence. LinkedIn returned HTTP 999 to the request check, so confirm the public profile in a regular browser.
+My classmate repeated the review for [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) and confirmed that adding an entry-level role made the employer research and career comparison clearer. He also repeated the [Issue #7](https://github.com/jasdeepn24/is218-career-portfolio/issues/7) review of the updated portfolio and project articles and confirmed that the project information, individual contributions and supporting evidence were clear. LinkedIn returned HTTP 999 to the request check, so confirm the public profile in a regular browser.
 
 ### Local and release handoff
 
@@ -92,4 +92,18 @@ The screenshot criterion is verified locally. Nine optimized WebP captures show 
 
 The game saved the demo run through its normal workflow. The Harbor receipts show one fictional request before and after confirmation. Both demos used disposable databases. The keyboard image records the existing simulation fixture opening the dialog. Physical controller checks and classmate review evidence are tracked separately.
 
-The production build passed. The four portfolio pages with new imagery fit at 375, 768 and 1280 CSS px in the browser, and the Improve and Hand Off anchor opened in the fresh preview. See the screenshot checks in `portfolio-site/TESTING.md`. The classmate observation and retry and the published-site check remain pending.
+The production build passed. The four portfolio pages with new imagery fit at 375, 768 and 1280 CSS px in the browser, and the Improve and Hand Off anchor opened in the fresh preview. See the screenshot checks in `portfolio-site/TESTING.md`. The published-site check for the final revision remains pending.
+
+## December 10 final submission plan
+
+1. Update Harbor Helpers from the verified Member C record and team specification. Use the December 9 browser-demo captures, with My Requests as the lead image, and describe ownership and the demo/Flask boundary.
+2. Add a dedicated portfolio-development case study linked from the existing Projects page. Use the archived employer research, design comparison and testing evidence.
+3. Build and verify the changed routes and assets, then prepare a review branch and pull request.
+
+Acceptance requires seven readable WebP copies with dated captions, separate schedule and two-request contexts, working source/demo links and documented verification limits. Check the two articles and discovery links at desktop and phone widths. Preserve the Highway Racing article, other project articles, résumé and professional links. Review the branch in a pull request before merging.
+
+### December 10 verification and handoff
+
+The Harbor Helpers article now records the final Member C work and links the team's verified revision, merged PR #18, CI and live simulation. The December 9 captures distinguish the earlier schedule from the later two-request dashboard. The portfolio-development case study is linked from Projects and uses existing research and test records. It records the career-research change and both confirmed classmate retries. The Harbor Helpers team record also leaves visual inspection of long-history print pagination open.
+
+The portfolio build and focused preview checks passed. See [the portfolio testing record](https://github.com/jasdeepn24/is218-career-portfolio/blob/main/portfolio-site/TESTING.md) for the scoped results after the review branch is merged.

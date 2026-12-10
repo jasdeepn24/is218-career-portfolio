@@ -1,6 +1,6 @@
 # IS218 Review 2 — Portfolio record
 
-Review 2 portfolio draft, November 25, 2026. The portfolio was committed through PR #4, merged into main, and published through GitHub Pages workflow run #8. Peer feedback and further improvements remain pending.
+Review 2 portfolio draft, November 25, 2026. The portfolio was committed through PR #4, merged into main, and published through GitHub Pages workflow run #8. Peer feedback and further improvements were pending at that stage.
 
 ## Two presentations, one content source
 
@@ -33,7 +33,7 @@ Added the exact résumé, professional links, notebook mockup, Highway/Campus ca
 
 Owner feedback incorporated: preserve the design, prioritize Review 2 requirements, show the updated internship/education, use merged Highway evidence, keep unfinished work honest, and avoid invented contributions. This is owner feedback, not peer feedback.
 
-**Peer feedback: pending.** No genuine classmate review record was supplied or found in the existing planning work. Ask a reader to identify career focus, find project evidence and the résumé, and distinguish implemented from planned features. Record actual feedback and changes after that review.
+**Review 2 peer feedback status.** A classmate review was pending at this stage. See the final retry record below.
 
 ## Verification and remaining work
 
@@ -45,7 +45,7 @@ See `TESTING.md` for actual checks and limits. The draft has both presentation o
 
 - [Professional portfolio](https://jasdeepn24.github.io/is218-career-portfolio/portfolio/) — the Review 3 version will appear there after the Pages deployment.
 - [Portfolio repository](https://github.com/jasdeepn24/is218-career-portfolio) · [Review 3 verification](./TESTING.md#review-3-verification)
-- [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. New portfolio peer feedback is pending.
+- [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2) records earlier career research feedback about adding an entry-level posting to the comparison. See the final record below for both confirmed retries.
 
 I chose Evidence-First because an internship recruiter can see my focus, open my résumé, and reach a project in the first few links. The featured project pairs an actual screenshot with short descriptions of what I did and how it was checked. The Notebook uses the same content in one column for a longer read and remains available in the footer.
 
@@ -61,7 +61,7 @@ After reviewing the local build, I kept Evidence-First and the existing palette.
 
 Professor feedback shifted the first screen from an internship introduction to the story of a 20-second drive and its saved result. Work gives a quick visual overview, while Case Studies gives each project room for a decision and evidence. Background and Contact keep the résumé and experience easy to find. The footer retains the earlier Notebook layout for comparison.
 
-The calculator article uses an actual CLI transcript to show recovery from a bad entry. Highway Racing, Campus Help and RPS retain their project captures and documented contributions. See the [Review 4 handoff](../docs/planning/review-4.md) and [local verification](./TESTING.md#review-4-verification). Publication and portfolio peer review are pending.
+The calculator article uses an actual CLI transcript to show recovery from a bad entry. Highway Racing, Campus Help and RPS retain their project captures and documented contributions. See the [Review 4 handoff](../docs/planning/review-4.md) and [local verification](./TESTING.md#review-4-verification). Publication and portfolio peer review were pending at that stage.
 
 ### Final masthead and interview refinement
 
@@ -69,4 +69,9 @@ The larger serif name gives the header a clear identity while the featured game 
 
 ### Final project evidence and interview flow
 
-I kept Highway Racing first and put Harbor Helpers and the calculator next so I can move from a project I directed to one I contributed to as part of a team, then explain a smaller coding example. The Harbor article puts the receipt contribution record and implementation PR at the top. The Racing article gives the current implementation and tests their own links and identifies the older visual by review. The calculator keeps its original terminal evidence. Portfolio Issue #7 lists the planned improvements. Specific classmate observations and the retry are awaiting documentation.
+I kept Highway Racing first and put Harbor Helpers and the calculator next so I can move from a project I directed to one I contributed to as part of a team, then explain a smaller coding example. The Harbor article puts the receipt contribution record and implementation PR at the top. The Racing article gives the current implementation and tests their own links and identifies the older visual by review. The calculator keeps its original terminal evidence. Portfolio Issue #7 lists the planned improvements. The final outcome is recorded below.
+
+
+## Final classmate retries
+
+For [Issue #2](https://github.com/jasdeepn24/is218-career-portfolio/issues/2#issuecomment-7576067084), my classmate reviewed the updated employer research and career comparison and confirmed that the added entry-level role made the comparison clearer. For [Issue #7](https://github.com/jasdeepn24/is218-career-portfolio/issues/7#issuecomment-7576067088), he reviewed the updated portfolio and project articles and confirmed that the project information, individual contributions and supporting evidence were clear.
